@@ -583,6 +583,57 @@ mark.red { background: var(--leech); color: var(--bone); }
   *, *::before, *::after { animation: none !important; transition: none !important; }
 }
 
+/* ===== จุดเสี่ยงที่ควรเลี่ยง + ศูนย์พักพิง ===== */
+.layers .dot { width: 14px; height: 14px; border-radius: 50%; background: var(--leech); flex: none; }
+.layers .lb-shel svg { width: 20px; height: 20px; color: var(--safe); }
+.layers button[aria-pressed="true"].lb-shel svg { color: #2E7A57; }
+.map .hot-g, .map .shel-g { display: none; }
+.map[data-ov="hot"] .hot-g, .map[data-ov="shelter"] .hot-g, .map[data-ov="shelter"] .shel-g { display: inline; }
+.map .hs { cursor: pointer; }
+.map .hs circle { fill: var(--leech); fill-opacity: 0.88; stroke: var(--night); stroke-width: 1.5; }
+.map .hs text { fill: #fff; font-family: var(--font-display); font-weight: 700; font-size: 11px; pointer-events: none; }
+.map .hs:hover circle, .map .hs:focus-visible circle, .map .hs.on circle { stroke: var(--bone); stroke-width: 3; }
+.map .hs:focus { outline: none; }
+.map[data-ov="shelter"] .hs circle { fill: none; stroke: var(--leech); stroke-width: 2.2; }
+.map[data-ov="shelter"] .hs.on circle { stroke: var(--bone); stroke-width: 3; }
+.map[data-ov="shelter"] .hs text { display: none; }
+.map .sb { cursor: pointer; color: var(--night); }
+.map .sb rect { fill: var(--safe); stroke: var(--night); stroke-width: 1; }
+.map .sb text { fill: var(--night); font-family: var(--font-display); font-weight: 700; font-size: 11px; }
+.hk-hot { display: flex; flex-wrap: wrap; align-items: center; gap: 6px 16px; font-size: 14px; }
+.hk-hot span { display: inline-flex; align-items: center; gap: 4px; }
+.hk-hot svg { width: 30px; height: 30px; }
+.hk-hot circle { fill: var(--leech); fill-opacity: 0.88; }
+.hk-ic { width: 16px; height: 16px; color: var(--safe); vertical-align: -2px; }
+.avoid, .shel { list-style: none; padding: 0; margin: 0; display: grid; gap: 8px; }
+.avoid li { display: flex; gap: 10px; align-items: flex-start; font-size: 16.5px; line-height: 1.55; padding: 6px 8px; border-radius: 10px; }
+.avoid li.on { background: rgba(217, 83, 79, 0.14); }
+.avoid li i { flex: none; width: 26px; height: 26px; border-radius: 50%; background: var(--leech); color: #fff; font-style: normal; font-family: var(--font-display); font-weight: 700; font-size: 13.5px; display: grid; place-items: center; margin-top: 1px; }
+.avoid li b { font-family: var(--font-display); }
+.shel a { display: flex; justify-content: space-between; gap: 10px; align-items: baseline; padding: 6px 12px; min-height: 40px; box-sizing: border-box; border: 1px solid rgba(98, 180, 141, 0.35); border-radius: 10px; color: var(--bone); text-decoration: none; font-size: 16px; line-height: 1.45; }
+.shel a span { flex: none; font-size: 14px; color: var(--safe); }
+.shel a:hover { background: rgba(98, 180, 141, 0.1); }
+.shel-more summary { cursor: pointer; color: var(--safe); font-size: 15.5px; padding: 4px 0; }
+.shel-more .shel { margin-top: 6px; }
+.near { display: flex; flex-wrap: wrap; align-items: center; gap: 6px 8px; font-size: 15.5px; margin: 0; color: var(--silt); }
+.near button { min-height: 36px; padding: 2px 12px; border-radius: 20px; border: 1px solid rgba(98, 180, 141, 0.45); background: transparent; color: var(--bone); font: inherit; font-size: 15px; cursor: pointer; }
+.near button:hover { background: rgba(98, 180, 141, 0.12); }
+.muted.sm { font-size: 14.5px; margin: 0; }
+.memos { display: grid; grid-template-columns: repeat(auto-fit, minmax(min(100%, 360px), 1fr)); gap: 16px; max-width: 1100px; }
+.memos .memo { max-width: none; align-content: start; }
+.platform .finder { max-height: calc(100vh - 96px); overflow-y: auto; overscroll-behavior: contain; }
+@media (max-width: 960px) { .platform .finder { max-height: none; overflow: visible; } }
+.map[data-ov="shelter"] .lab.sm { display: none; }
+.map .sb text { font-size: 13px; }
+.fc-tabs { display: grid; grid-template-columns: minmax(0, 0.8fr) minmax(0, 1.2fr); gap: 4px; padding: 4px; border-radius: 12px; background: rgba(233, 227, 211, 0.06); }
+.fc-tabs button { display: inline-flex; align-items: center; justify-content: center; gap: 6px; min-height: 42px; padding: 4px 8px; border: 0; border-radius: 9px; background: transparent; color: var(--silt); font-family: var(--font-display); font-size: 15.5px; cursor: pointer; }
+.fc-tabs button[aria-selected="true"] { background: var(--bone); color: var(--night); font-weight: 600; }
+.fc-tabs .dot { width: 10px; height: 10px; border-radius: 50%; background: var(--leech); flex: none; }
+.fc-pane { display: grid; gap: 16px; }
+.fc-pane[hidden] { display: none; }
+.nw { white-space: nowrap; }
+@media (max-width: 480px) { .fc-tabs button { font-size: 14px; padding: 4px 6px; white-space: nowrap; } }
+
 </style>
 </head>
 <body>
@@ -722,7 +773,7 @@ mark.red { background: var(--leech); color: var(--bone); }
 <!-- ===== แผนที่เฝ้าระวัง: เลือกสัตว์ หรือเลือกเขต ===== -->
 <section class="page" id="p-map" data-ch="3">
   <div class="eyebrow">แผนที่เฝ้าระวัง · 50 เขต</div>
-  <h2>เลือกสัตว์ หรือเลือกเขต เพื่อดูว่าพื้นที่ไหนต้องระวังอะไร และต้องแก้อะไร</h2>
+  <h2>เลือกสัตว์ หรือเลือกเขต เพื่อดูว่าพื้นที่ไหนต้องระวังอะไร ต้องแก้อะไร และอพยพไปที่ไหน</h2>
   <div class="layers" id="layers" role="group" aria-label="เลือกข้อมูลบนแผนที่">
     <button type="button" data-l="all" aria-pressed="true">สัตว์อันตรายทั้งหมด</button>
     <button type="button" data-l="leech" aria-pressed="false"><svg viewBox="0 0 120 80" aria-hidden="true"><use href="#leech"/></svg>ปลิง</button>
@@ -730,11 +781,13 @@ mark.red { background: var(--leech); color: var(--bone); }
     <button type="button" data-l="centipede" aria-pressed="false"><svg viewBox="0 0 120 80" aria-hidden="true"><use href="#centipede"/></svg>ตะขาบ</button>
     <button type="button" data-l="rat" aria-pressed="false"><svg viewBox="0 0 120 80" aria-hidden="true"><use href="#rat"/></svg>หนู / ฉี่หนู</button>
     <button type="button" data-l="stand" aria-pressed="false">น้ำขัง 3 วันขึ้นไป</button>
+    <button type="button" data-l="hot" aria-pressed="false" class="lb-hot"><i class="dot" aria-hidden="true"></i>จุดเสี่ยงที่ควรเลี่ยง</button>
+    <button type="button" data-l="shelter" aria-pressed="false" class="lb-shel"><svg viewBox="0 0 32 32" aria-hidden="true"><use href="#i-house"/></svg>ศูนย์พักพิง</button>
   </div>
   <p class="layer-note" id="layerNote" aria-live="polite"></p>
   <div class="platform">
     <div>
-      <div class="map" id="map" role="img" aria-label="แผนที่ 50 เขตของกรุงเทพฯ สีของเขตคือจำนวนคำร้องช่วงน้ำท่วมตามข้อมูลที่เลือก"></div>
+      <div class="map" id="map" role="img" aria-label="แผนที่ 50 เขตของกรุงเทพฯ แสดงจำนวนคำร้องช่วงน้ำท่วม จุดเสี่ยงที่ควรเลี่ยง หรือศูนย์พักพิง ตามข้อมูลที่เลือก"></div>
       <p class="swipe">ปัดแผนที่ไปทางซ้าย–ขวาเพื่อดูทั้งหมด</p>
       <div class="heatkey" id="mapKey"></div>
     </div>
@@ -744,8 +797,11 @@ mark.red { background: var(--leech); color: var(--bone); }
       <div class="finder-card" id="dCard" aria-live="polite"></div>
     </div>
   </div>
-  <aside class="memo rise"><span class="memo-to"><svg viewBox="0 0 64 64" aria-hidden="true"><use href="#i-mega"/></svg>ถึงผู้รับผิดชอบ</span><h3>เริ่มจาก 5 เขตฝั่งตะวันออกที่น้ำขังนานที่สุด</h3><p>ลาดกระบัง ประเวศ สะพานสูง หนองจอก และมีนบุรี มีคำร้องสัตว์อันตรายรวมกัน 100 จาก 332 เรื่อง หรือเกือบ 1 ใน 3 ของทั้งเมือง ใช้แผนที่นี้กำหนดว่าเขตไหนต้องได้ทีมแบบไหนก่อน และส่งต่อให้สำนักงานเขตใช้เตือนคนในพื้นที่</p><span class="ev">คำร้องที่แจ้งว่าน้ำขัง 3 วันขึ้นไป 5 เขตนี้รวมกัน 2,064 จาก 3,336 เรื่อง</span></aside>
-  <details class="how"><summary>แผนที่นี้ทำยังไง</summary><p>นับคำร้องช่วงน้ำท่วม 25 ก.ย.–10 ต.ค. แยกตามเขตและชนิดสัตว์ “สัตว์อันตรายทั้งหมด” รวมคำร้องที่เขียนกว้างๆ ว่าสัตว์มีพิษหรือสัตว์เลื้อยคลานด้วย ส่วน “น้ำขัง 3 วันขึ้นไป” คือคำร้องที่แจ้งว่าน้ำท่วมมาแล้ว 3 วันขึ้นไป มีทั้งหมด 3,336 เรื่อง เส้นแบ่งเขตเป็นค่าประมาณที่คำนวณจากพิกัดของคำร้อง จึงอาจไม่ตรงกับแผนที่ทางการทุกจุด ตัวเลข 67 จาก 75 เรื่องของปลิง นับละเอียดกว่ารายเขต โดยแบ่งเมืองเป็นช่องละราว 900 × 900 เมตร แล้วดูว่าคำร้องเรื่องปลิงอยู่ในช่องที่มีคนแจ้งว่าน้ำขัง 3 วันขึ้นไปหรือไม่ เขตที่คำร้องน้อยไม่ได้แปลว่าไม่มีอันตราย เพราะเขตที่คนใช้ Traffy Fondue มากจะมีคำร้องมากตามไปด้วย</p></details>
+  <div class="memos">
+    <aside class="memo rise"><span class="memo-to"><svg viewBox="0 0 64 64" aria-hidden="true"><use href="#i-mega"/></svg>ถึงผู้รับผิดชอบ</span><h3>เริ่มจาก 5 เขตฝั่งตะวันออกที่น้ำขังนานที่สุด</h3><p>ลาดกระบัง ประเวศ สะพานสูง หนองจอก และมีนบุรี มีคำร้องสัตว์อันตรายรวมกัน 100 จาก 332 เรื่อง หรือเกือบ 1 ใน 3 ของทั้งเมือง ใช้แผนที่นี้กำหนดว่าเขตไหนต้องได้ทีมแบบไหนก่อน และส่งต่อให้สำนักงานเขตใช้เตือนคนในพื้นที่</p><span class="ev">คำร้องที่แจ้งว่าน้ำขัง 3 วันขึ้นไป 5 เขตนี้รวมกัน 2,064 จาก 3,336 เรื่อง</span></aside>
+    <aside class="memo rise"><span class="memo-to"><svg viewBox="0 0 64 64" aria-hidden="true"><use href="#i-mega"/></svg>ถึงผู้รับผิดชอบ</span><h3>ข้อความเตือนเดียว บอกทั้งจุดที่ควรเลี่ยง และศูนย์พักพิงใกล้บ้าน</h3><p>ปภ. เคยส่งข้อความแจ้งศูนย์พักพิงถึงมือถือของคนกรุงเทพฯ แล้ว ข้อความเดียวกันควรบอกด้วยว่าแขวงไหนมีสัตว์อะไร และควรเลี่ยงการลุยน้ำตรงไหน 13 แขวงนี้ควรได้ทั้งคำเตือน ทีมจับสัตว์ และรถรับไปศูนย์พักพิงก่อน</p><span class="ev">13 แขวง มีคำร้องสัตว์อันตรายรวม 132 จาก 332 เรื่อง</span></aside>
+  </div>
+  <details class="how"><summary>แผนที่นี้ทำยังไง</summary><p>นับคำร้องช่วงน้ำท่วม 25 ก.ย.–10 ต.ค. แยกตามเขตและชนิดสัตว์ “สัตว์อันตรายทั้งหมด” รวมคำร้องที่เขียนกว้างๆ ว่าสัตว์มีพิษหรือสัตว์เลื้อยคลานด้วย ส่วน “น้ำขัง 3 วันขึ้นไป” คือคำร้องที่แจ้งว่าน้ำท่วมมาแล้ว 3 วันขึ้นไป มีทั้งหมด 3,336 เรื่อง เส้นแบ่งเขตเป็นค่าประมาณที่คำนวณจากพิกัดของคำร้อง จึงอาจไม่ตรงกับแผนที่ทางการทุกจุด ตัวเลข 67 จาก 75 เรื่องของปลิง นับละเอียดกว่ารายเขต โดยแบ่งเมืองเป็นช่องละราว 900 × 900 เมตร แล้วดูว่าคำร้องเรื่องปลิงอยู่ในช่องที่มีคนแจ้งว่าน้ำขัง 3 วันขึ้นไปหรือไม่ เขตที่คำร้องน้อยไม่ได้แปลว่าไม่มีอันตราย เพราะเขตที่คนใช้ Traffy Fondue มากจะมีคำร้องมากตามไปด้วย</p><p>“จุดเสี่ยงที่ควรเลี่ยง” คือแขวงที่มีคำร้องสัตว์อันตรายช่วงน้ำท่วม 8 เรื่องขึ้นไป วงกลมวางไว้ที่กลางกลุ่มคำร้องทุกประเภทของแขวงนั้น ไม่ใช่ตำแหน่งบ้านของผู้แจ้ง ส่วนศูนย์พักพิงรวมรายชื่อจากข่าว PPTV (26 ก.ย.) Time Out และไทยรัฐ (28 ก.ย.) และเดลินิวส์ ซึ่งไม่มีพิกัดอาคาร จึงวางไว้ระดับเขต ปุ่ม “นำทาง” จะค้นชื่อศูนย์ใน Google Maps รายชื่ออาจไม่ครบหรือเปลี่ยนไปแล้ว ควรเช็กกับ 1555 หรือ floodsupport.bangkok.go.th ก่อนเดินทาง</p></details>
 </section>
 
 <!-- ======================= บทที่ 4 · ต้องแก้อะไรก่อน ======================= -->
@@ -852,6 +908,10 @@ mark.red { background: var(--leech); color: var(--bone); }
       <li><a href="https://www.bangkokbiznews.com/health/1254276">กรุงเทพธุรกิจ: สธ.เตือนโรคฉี่หนูช่วงน้ำท่วม</a></li>
       <li><a href="https://www.thaipbs.or.th/news/content/280457">Thai PBS: 4 ข้อห้ามถูกงูกัด</a></li>
       <li><a href="https://scotlandisland.org.au/?p=284">Scotland Island: Leeches</a></li>
+      <li><a href="https://www.pptvhd36.com/news/%E0%B8%AA%E0%B8%B1%E0%B8%87%E0%B8%84%E0%B8%A1/284169">PPTV: เปิดพิกัดศูนย์พักพิงชั่วคราวทั่วกรุงเทพฯ (26 ก.ย. 2569)</a></li>
+      <li><a href="https://www.timeout.com/bangkok/th/news/flood-shelter-locations-around-bangkok-092826">Time Out: พิกัดศูนย์พักพิงรอบกรุงเทพฯ (28 ก.ย. 2569)</a></li>
+      <li><a href="https://www.thairath.co.th/lifestyle/life/2962534">ไทยรัฐ: ศูนย์พักพิงน้ำท่วมกรุงเทพฯ (28 ก.ย. 2569)</a></li>
+      <li><a href="https://www.dailynews.co.th/news/6225934/">เดลินิวส์: ปภ. ส่งข้อความแจ้งศูนย์พักพิงชั่วคราว</a></li>
     </ul></div>
   </div>
 </footer>
@@ -1439,6 +1499,63 @@ window.STORY = {
      d = [ชื่อเขต, เส้นขอบ SVG, ตำแหน่งชื่อ x, y, ขนาดที่ว่างรอบชื่อ,
           คำร้องที่บอกว่าน้ำขัง 3 วันขึ้นไป สะสมรายวัน 25 ก.ย.–10 ต.ค. (16 วัน),
           คำร้องเรื่องปลิง สะสมรายวัน 16 วัน] */
+  /* จุดเสี่ยงที่ควรเลี่ยง: แขวงที่มีคำร้องสัตว์อันตรายช่วงน้ำท่วม 8 เรื่องขึ้นไป
+     [แขวง, เขต, คำร้องสัตว์อันตราย, {ชนิด: เรื่อง}, คำร้องน้ำขัง 3 วันขึ้นไป, x, y]
+     x,y = ค่ากลางของคำร้องทุกประเภทในแขวงนั้น (ไม่ใช่ตำแหน่งผู้แจ้ง)
+     ศูนย์พักพิง: รวมรายชื่อจาก PPTV 26 ก.ย., Time Out และไทยรัฐ 28 ก.ย., เดลินิวส์ (ตลิ่งชัน) 2569
+     adj: เขตที่ติดกันบนแผนที่ (คำนวณจากเส้นแบ่งเขตโดยประมาณ) */
+  safe: {
+    hot: [
+      ["สะพานสูง","สะพานสูง",19,{"leech":8,"snake":4,"centipede":3,"rat":2},409,484.0,264.1],
+      ["มีนบุรี","มีนบุรี",12,{"leech":6,"snake":3,"centipede":2},209,521.2,203.5],
+      ["ลำผักชี","หนองจอก",11,{"leech":8,"snake":1,"centipede":2},234,644.0,223.1],
+      ["คลองจั่น","บางกะปิ",11,{"snake":6,"centipede":2,"rat":2},96,414.6,250.8],
+      ["หัวหมาก","บางกะปิ",11,{"leech":1,"snake":2,"rat":3},106,410.3,276.6],
+      ["สวนหลวง","สวนหลวง",10,{"snake":1,"centipede":3,"rat":3},116,403.9,305.8],
+      ["บางชัน","คลองสามวา",9,{"leech":2,"snake":1,"rat":1},59,496.0,162.5],
+      ["คลองกุ่ม","บึงกุ่ม",9,{"leech":2,"snake":2,"rat":2},136,439.0,228.4],
+      ["ดินแดง","ดินแดง",8,{"snake":1,"rat":6},3,314.7,258.5],
+      ["อนุสาวรีย์","บางเขน",8,{"snake":6},57,373.6,119.8],
+      ["ดอกไม้","ประเวศ",8,{"leech":3},123,476.7,378.6],
+      ["แสนแสบ","มีนบุรี",8,{"leech":7,"snake":1},177,581.8,199.3],
+      ["คลองถนน","สายไหม",8,{"leech":5,"snake":3},51,394.6,91.5]
+    ],
+    sh: {
+      "คลองสามวา":["โรงพยาบาลรัตนประชารักษ์","โรงเรียนวัดบัวแก้ว","โรงเรียนบางชัน","โรงเรียนวัดคู้บอน","โรงเรียนประชาราษฎร์อุปถัมภ์วิทยา","โรงเรียนสุเหร่าคลองหนึ่ง","โรงเรียนกลางคลองสอง","โรงเรียนบ้านหนองระแหง","โรงเรียนวัดแป้นทอง","โรงเรียนวัดพระยาสุเรนทร์","โรงเรียนสุเหร่าสามวา","วัดพระยาสุเรนทร์"],
+      "คันนายาว":["โรงเรียนจินดาบำรุง","โรงเรียนคันนายาว (ธารินเจริญสงเคราะห์)"],
+      "จตุจักร":["มหาวิทยาลัยราชภัฏจันทรเกษม","โรงเรียนบ้านลาดพร้าว","โรงเรียนเสนานิคม","วัดเทวสุนทร","โรงเรียนวัดเทวสุนทร","โรงเรียนประชานิเวศน์","โรงเรียนมัธยมประชานิเวศน์","โรงเรียนวัดเสมียนนารี","โรงเรียนรัตนโกสินทร์สมโภช ราชทานอุปถัมภ์","ศูนย์จตุจักร"],
+      "ดอนเมือง":["โรงเรียนวัดดอนเมือง","โรงเรียนพหลโยธิน"],
+      "ทวีวัฒนา":["โรงเรียนมัธยมปุรณาวาส","โรงเรียนวัดปุรณาวาส","โรงเรียนตั้งพิรุฬห์ธรรม","โรงเรียนคลองทวีวัฒนา (ทองน่วมอนุสรณ์)","โรงเรียนคลองบางพรหม","โรงเรียนคลองต้นไทร (สุขล้อมอุทิศ)","โรงเรียนคลองมหาสวัสดิ์"],
+      "ทุ่งครุ":["โรงเรียนบางมด (ต้นเปาว์วิทยาคาร)"],
+      "บางเขน":["วัดศิริพงษ์ธรรมนิมิต","โรงเรียนประชาภิบาล","อาคารพุทธวิชชาลัย มหาวิทยาลัยราชภัฏพระนคร"],
+      "บางกะปิ":["โรงเรียนบ้านบางกะปิ"],
+      "บางซื่อ":["โรงเรียนวัดประดู่ธรรมประชาธิปัตย์","ศูนย์พัฒนาเด็กเล็กชุมชนหัวจักรรถไฟตึกแดง"],
+      "บางนา":["โรงเรียนผ่องพลอยอนุสรณ์","ศูนย์พัฒนาเด็กก่อนวัยเรียนผ่องพลอยอนุสรณ์","โรงเรียนอำนวยกนกศิริอนุสรณ์","โรงเรียนวัดบางนานอก","โรงเรียนวัดบางนาใน","โรงเรียนพี้ยนพินอนุสรณ์","โรงเรียนศรีเอี่ยมอนุสรณ์","โรงเรียนรุ่งเรืองอุปถัมภ์"],
+      "บึงกุ่ม":["สำนักงานเขตบึงกุ่ม","โรงเรียนคลองลำเจียก (หวังทองบำรุง)","โรงเรียนแย้มจาดวิชชานุสรณ์","โรงเรียนวัดบางเตย"],
+      "ประเวศ":["สำนักงานเขตประเวศ","โรงเรียนฝึกอาชีพประเวศ","โรงเรียนสุเหร่าจระเข้ขบ"],
+      "พระโขนง":["วัดวชิรธรรมสาธิต"],
+      "มีนบุรี":["ศาลาประชาคม สำนักงานเขตมีนบุรี","โรงเรียนวังเล็กวิทยานุสรณ์","โรงเรียนสุเหร่าทรายกองดิน","โรงเรียนสุเหร่าบางชัน","โรงเรียนศาลาคู้"],
+      "ราชเทวี":["โรงเรียนสันติราษฎร์วิทยาลัย"],
+      "ลาดกระบัง":["โรงเรียนขุมทอง","โรงเรียนแดงเป้า","โรงเรียนเคหะชุมชนลาดกระบัง","โรงเรียนวัดบำรุงรื่น","โรงเรียนวัดสุทธาโภชน์","โรงเรียนวัดลานบุญ","โรงเรียนวัดลาดกระบัง","โรงเรียนวัดสังฆราชา","โรงเรียนวัดปากบึง","โรงเรียนรัตนโกสินทร์สมโภชน์ลาดกระบัง","โรงเรียนสุเหร่าลำนายโส"],
+      "ลาดพร้าว":["วัดลาดปลาเค้า","โรงเรียนวัดลาดปลาเค้า","โรงเรียนวัดลาดพร้าว","โรงเรียนเพชรถนอม","โรงเรียนเทพวิทยา","โรงเรียนลอยสายอนุสรณ์","โรงเรียนคลองทรงกระเทียม","ศูนย์ส่งเสริมการเรียนรู้ระดับเขตลาดพร้าว"],
+      "วังทองหลาง":["วิทยาลัยพณิชยการอินทราชัย"],
+      "วัฒนา":["โรงเรียนสุเหร่าบ้านดอน","โรงเรียนแจ่มจันทร์","โรงเรียนสวัสดีวิทยา","โรงเรียนสุเหร่าสามอิน","โรงเรียนวัดธาตุทอง (เรือนเขียวสะอาด)","โรงเรียนสุเหร่าบางมะเขือ"],
+      "สวนหลวง":["สำนักงานเขตสวนหลวง","ศูนย์เด็กเล็กชุมชนธรรมานุรักษ์"],
+      "สะพานสูง":["โรงเรียนสามแยกคลองหลอแหล","โรงเรียนสุเหร่าซีรอ (ราษฎร์สามัคคี)","โรงเรียนสุเหร่าลาดบัวขาว","โรงเรียนสมโภชกรุงอนุสรณ์ (200 ปี)","โรงเรียนสุเหร่าทับช้างคลองบน","โรงเรียนศรีพฤฒา","โรงเรียนวัดลาดบัวขาว","ศูนย์นันทนาการเขตสะพานสูง"],
+      "สายไหม":["โรงเรียนประชานุกูล"],
+      "หนองจอก":["โรงเรียนลำเจดีย์","โรงเรียนหลวงแพ่ง (บำรุงรัฐกิจ)","โรงเรียนคลองสอง","โรงเรียนนีลราษฎร์อุปถัมภ์","โรงเรียนบ้านลำต้นกล้วย","โรงเรียนลำบุหรี่พวง","โรงเรียนคารีอุปถัมภ์","โรงเรียนวัดราษฎร์บำรุง","โรงเรียนสุเหร่านาตับ","โรงเรียนสุเหร่าศาลาแดง","โรงเรียนวัดทรัพย์สโมสร","โรงเรียนสุเหร่าหะยีมินา","โรงเรียนวัดพระยาปลา"],
+      "หลักสี่":["โรงเรียนวัดหลักสี่ (ทองใบทิวารีวิทยา)","โรงเรียนบางเขน (ไว้สาลีอนุสรณ์)","โรงเรียนการเคหะท่าทราย","โรงเรียนทุ่งสองห้อง (คุปตัษเฐียรอุทิศ)"],
+      "ห้วยขวาง":["ห้องประชุมประชาราษฎร์บำเพ็ญ สำนักงานเขตห้วยขวาง"],
+      "ดินแดง":["โรงเรียนวิชูทิศ"],
+      "พญาไท":["อาคารศูนย์บริการสาธารณสุข 51 (เดิม) วัดไผ่ตัน"],
+      "คลองสาน":["โรงเรียนวัดสุวรรณ","โรงเรียนวัดทองเพลง","โรงเรียนวัดทองธรรมชาติ","โรงเรียนวัดทองนพคุณ","โรงเรียนวัดเศวตฉัตร","โรงเรียนวัดสุทธาราม","โรงเรียนมัธยมวัดสุทธาราม","โรงเรียนวัดพิชัยญาติ"],
+      "คลองเตย":["โรงเรียนชุมชนหมู่บ้านพัฒนา","โรงเรียนศูนย์รวมน้ำใจ","โรงเรียนวัดสะพาน","โรงเรียนวัดคลองเตย"],
+      "บางกอกใหญ่":["โรงเรียนวัดราชสิทธาราม","โรงเรียนวัดนาคกลาง","โรงเรียนวัดใหม่พิเรนทร์","โรงเรียนวัดท่าพระ","โรงเรียนวัดดีดวด","โรงเรียนวัดประดู่ฉิมพลี"],
+      "ราษฎร์บูรณะ":["โรงเรียนวัดบางปะกอก","โรงเรียนรัตนจีนะอุทิศ","โรงเรียนวัดประเสริฐสุทธาวาส","โรงเรียนวัดสารอด","โรงเรียนวัดสน","โรงเรียนวัดแจงร้อน"],
+      "ตลิ่งชัน":["โรงเรียนฉิมพลี","โรงเรียนวัดอินทราวาส"]
+    },
+    adj: {"คลองสาน":["ธนบุรี","บางคอแหลม","บางรัก","พระนคร","สัมพันธวงศ์","สาทร"],"คลองสามวา":["คันนายาว","บางเขน","มีนบุรี","สายไหม","หนองจอก"],"คลองเตย":["ปทุมวัน","พระโขนง","ยานนาวา","วัฒนา","สาทร"],"คันนายาว":["คลองสามวา","บางเขน","บึงกุ่ม","มีนบุรี","สะพานสูง"],"จตุจักร":["ดินแดง","บางซื่อ","บางเขน","พญาไท","ลาดพร้าว","หลักสี่","ห้วยขวาง"],"จอมทอง":["ทุ่งครุ","ธนบุรี","บางขุนเทียน","บางบอน","ภาษีเจริญ","ราษฎร์บูรณะ"],"ดอนเมือง":["บางเขน","สายไหม","หลักสี่"],"ดินแดง":["จตุจักร","พญาไท","ราชเทวี","ห้วยขวาง"],"ดุสิต":["บางซื่อ","บางพลัด","ป้อมปราบศัตรูพ่าย","พญาไท","พระนคร","ราชเทวี"],"ตลิ่งชัน":["ทวีวัฒนา","บางกอกน้อย","บางกอกใหญ่","บางพลัด","บางแค","ภาษีเจริญ"],"ทวีวัฒนา":["ตลิ่งชัน","บางแค","หนองแขม"],"ทุ่งครุ":["จอมทอง","บางขุนเทียน","ราษฎร์บูรณะ"],"ธนบุรี":["คลองสาน","จอมทอง","บางกอกใหญ่","บางคอแหลม","พระนคร","ภาษีเจริญ","ราษฎร์บูรณะ"],"บางกอกน้อย":["ตลิ่งชัน","บางกอกใหญ่","บางพลัด","พระนคร"],"บางกอกใหญ่":["ตลิ่งชัน","ธนบุรี","บางกอกน้อย","พระนคร","ภาษีเจริญ"],"บางกะปิ":["บึงกุ่ม","ประเวศ","ลาดพร้าว","วังทองหลาง","สวนหลวง","สะพานสูง","ห้วยขวาง"],"บางขุนเทียน":["จอมทอง","ทุ่งครุ","บางบอน"],"บางคอแหลม":["คลองสาน","ธนบุรี","ยานนาวา","ราษฎร์บูรณะ","สาทร"],"บางซื่อ":["จตุจักร","ดุสิต","บางพลัด","พญาไท","หลักสี่"],"บางนา":["ประเวศ","พระโขนง"],"บางบอน":["จอมทอง","บางขุนเทียน","บางแค","ภาษีเจริญ","หนองแขม"],"บางพลัด":["ดุสิต","ตลิ่งชัน","บางกอกน้อย","บางซื่อ","พระนคร"],"บางรัก":["คลองสาน","ปทุมวัน","สัมพันธวงศ์","สาทร"],"บางเขน":["คลองสามวา","คันนายาว","จตุจักร","ดอนเมือง","บึงกุ่ม","ลาดพร้าว","สายไหม","หลักสี่"],"บางแค":["ตลิ่งชัน","ทวีวัฒนา","บางบอน","ภาษีเจริญ","หนองแขม"],"บึงกุ่ม":["คันนายาว","บางกะปิ","บางเขน","ลาดพร้าว","สะพานสูง"],"ปทุมวัน":["คลองเตย","บางรัก","ป้อมปราบศัตรูพ่าย","ราชเทวี","วัฒนา","สัมพันธวงศ์","สาทร"],"ประเวศ":["บางกะปิ","บางนา","พระโขนง","ลาดกระบัง","สวนหลวง","สะพานสูง"],"ป้อมปราบศัตรูพ่าย":["ดุสิต","ปทุมวัน","พระนคร","ราชเทวี","สัมพันธวงศ์"],"พญาไท":["จตุจักร","ดินแดง","ดุสิต","บางซื่อ","ราชเทวี"],"พระนคร":["คลองสาน","ดุสิต","ธนบุรี","บางกอกน้อย","บางกอกใหญ่","บางพลัด","ป้อมปราบศัตรูพ่าย","สัมพันธวงศ์"],"พระโขนง":["คลองเตย","บางนา","ประเวศ","วัฒนา","สวนหลวง"],"ภาษีเจริญ":["จอมทอง","ตลิ่งชัน","ธนบุรี","บางกอกใหญ่","บางบอน","บางแค"],"มีนบุรี":["คลองสามวา","คันนายาว","ลาดกระบัง","สะพานสูง","หนองจอก"],"ยานนาวา":["คลองเตย","บางคอแหลม","ราษฎร์บูรณะ","สาทร"],"ราชเทวี":["ดินแดง","ดุสิต","ปทุมวัน","ป้อมปราบศัตรูพ่าย","พญาไท","วัฒนา","ห้วยขวาง"],"ราษฎร์บูรณะ":["จอมทอง","ทุ่งครุ","ธนบุรี","บางคอแหลม","ยานนาวา"],"ลาดกระบัง":["ประเวศ","มีนบุรี","สะพานสูง","หนองจอก"],"ลาดพร้าว":["จตุจักร","บางกะปิ","บางเขน","บึงกุ่ม","วังทองหลาง","ห้วยขวาง"],"วังทองหลาง":["บางกะปิ","ลาดพร้าว","ห้วยขวาง"],"วัฒนา":["คลองเตย","ปทุมวัน","พระโขนง","ราชเทวี","สวนหลวง","ห้วยขวาง"],"สวนหลวง":["บางกะปิ","ประเวศ","พระโขนง","วัฒนา","ห้วยขวาง"],"สะพานสูง":["คันนายาว","บางกะปิ","บึงกุ่ม","ประเวศ","มีนบุรี","ลาดกระบัง"],"สัมพันธวงศ์":["คลองสาน","บางรัก","ปทุมวัน","ป้อมปราบศัตรูพ่าย","พระนคร"],"สาทร":["คลองสาน","คลองเตย","บางคอแหลม","บางรัก","ปทุมวัน","ยานนาวา"],"สายไหม":["คลองสามวา","ดอนเมือง","บางเขน"],"หนองจอก":["คลองสามวา","มีนบุรี","ลาดกระบัง"],"หนองแขม":["ทวีวัฒนา","บางบอน","บางแค"],"หลักสี่":["จตุจักร","ดอนเมือง","บางซื่อ","บางเขน"],"ห้วยขวาง":["จตุจักร","ดินแดง","บางกะปิ","ราชเทวี","ลาดพร้าว","วังทองหลาง","วัฒนา","สวนหลวง"]}
+  },
   map: { W: 810.0, H: 633.0, d: [
     ["คลองสาน","M234.4 342.0L231.9 341.4L228.6 338.1L227.7 334.4L225.3 331.6L225.0 317.6L225.6 315.9L227.7 313.6L228.1 308.0L230.7 304.6L231.6 300.9L233.0 300.1L235.6 299.7L238.7 297.4L246.9 305.4L250.6 306.3L251.7 307.4L252.0 327.4L251.4 329.1L249.3 331.4L248.9 334.0L248.1 335.4L244.4 336.3L241.6 338.7L238.4 339.3L236.1 341.4Z",238.5,322.5,15.0,[0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0],[0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0]],
     ["คลองสามวา","M492.4 195.0L489.9 194.4L480.3 184.6L479.9 176.0L477.1 172.0L477.0 164.6L476.4 162.9L459.4 145.7L459.6 144.9L467.4 137.1L468.3 133.4L470.7 130.6L471.3 115.4L474.9 111.6L478.6 110.7L482.4 107.1L483.3 103.4L485.9 100.0L485.7 94.4L483.3 91.6L482.7 88.4L480.3 85.6L479.7 82.4L477.6 80.1L477.0 78.4L477.1 68.0L479.7 64.6L480.6 60.9L489.9 51.6L491.0 51.1L570.4 51.0L572.1 50.4L578.0 45.1L595.0 44.9L598.4 42.3L601.6 41.7L603.9 39.6L605.1 39.6L606.0 41.6L606.1 55.0L608.7 58.4L609.6 62.1L611.7 64.4L612.1 76.0L614.4 78.9L615.0 80.6L614.9 88.0L612.3 91.4L611.7 94.6L609.3 97.4L609.0 99.4L609.6 101.1L611.7 103.4L612.3 106.6L614.7 109.4L615.3 112.6L617.9 116.0L617.9 124.0L615.6 126.9L615.0 128.6L615.0 138.4L615.6 140.1L617.7 142.4L618.3 145.6L620.9 149.0L621.0 153.4L620.4 155.1L619.0 155.9L616.4 156.3L613.0 158.9L602.0 159.1L598.6 161.7L595.4 162.3L584.1 173.4L580.4 174.3L577.6 176.7L574.4 177.3L571.6 179.7L568.4 180.3L566.1 182.4L562.4 183.3L559.7 185.6L558.9 185.4L545.1 171.6L543.4 171.0L536.6 171.0L534.9 171.6L529.6 176.7L521.0 177.1L517.6 179.7L514.4 180.3L506.1 188.4L502.4 189.3L499.6 191.7L496.4 192.3L494.1 194.4Z",550.5,112.5,60.3,[0,3,11,27,41,56,68,80,99,111,117,134,154,157,159,161],[0,0,0,0,1,1,1,1,3,3,3,4,4,4,4,4]],
@@ -1742,7 +1859,15 @@ document.querySelectorAll('.wanted .poster, #cal span').forEach(c => c.style.set
     centipede: { k: 5, n: 'คำร้องเรื่องตะขาบ', bins: AB, lab: AL, flat: true },
     rat: { k: 6, n: 'คำร้องเรื่องหนูและฉี่หนู', bins: AB, lab: AL, extra: 'พบทั้งในเขตเมืองและชานเมือง' },
     stand: { k: 7, n: 'คำร้องที่แจ้งว่าน้ำขัง 3 วันขึ้นไป', bins: [0, 1, 50, 100, 200, 350], lab: ['0', '1–49', '50–99', '100–199', '200–349', '350+'] },
+    hot: { ov: 1 },
+    shelter: { ov: 1 },
   };
+  /* จุดเสี่ยงที่ควรเลี่ยง (รายแขวง) และศูนย์พักพิง (รายเขต) */
+  const SF = S.safe, HOT = SF.hot.map(([sub, dist, n, a, st, x, y], i) => ({ i: i + 1, sub, dist, n, a, st, x, y }));
+  const SH = SF.sh, nSh = d => (SH[d] || []).length;
+  const ANAME = { leech: 'ปลิง', snake: 'งู', centipede: 'ตะขาบ', rat: 'หนู' };
+  const gmap = (nm, d) => 'https://www.google.com/maps/search/?api=1&query=' + encodeURIComponent(`${nm} เขต${d} กรุงเทพ`);
+  const POS = Object.fromEntries(M.d.map(([name, , x, y]) => [name, [x, y]]));
   const ANI = [['leech', 'ปลิง', 3], ['snake', 'งู', 4], ['centipede', 'ตะขาบ', 5], ['rat', 'หนู / ฉี่หนู', 6]];
   const FIX = {
     leech: ['i-salt', 'สูบหรือระบายน้ำที่ขังนาน แจกบูทและเกลือ และตั้งจุดปฐมพยาบาลห้ามเลือด'],
@@ -1755,23 +1880,63 @@ document.querySelectorAll('.wanted .poster, #cal span').forEach(c => c.style.set
   const rankOf = (k, v) => 1 + D.filter(r => r[k] > v).length;
   const colOf = (L, v) => { let c = 0; L.bins.forEach((b, i) => { if (v >= b) c = i; }); return COL[c]; };
   const s = el('svg', { viewBox: `0 0 ${M.W} ${M.H}` }, box);
-  const gF = el('g', {}, s), gE = el('g', {}, s), gL = el('g', {}, s), hl = el('path', { class: 'hl', style: 'display:none' }, s);
+  const gF = el('g', {}, s), gE = el('g', {}, s), gS = el('g', { class: 'shel-g' }, s), gL = el('g', {}, s), gH = el('g', { class: 'hot-g' }, s), hl = el('path', { class: 'hl', style: 'display:none' }, s);
   const P = M.d.map(([name, d, x, y, r]) => {
     const p = el('path', { d, class: 'dist' }, gF);
     el('path', { d, class: 'edge' }, gE);
-    if (r >= 15) txt(name, { x, y, class: 'lab', 'font-size': r >= 24 ? 13.5 : 10.5, 'text-anchor': 'middle', 'dominant-baseline': 'middle' }, gL);
+    if (r >= 15) txt(name, { x, y, class: r >= 24 ? 'lab' : 'lab sm', 'font-size': r >= 24 ? 13.5 : 10.5, 'text-anchor': 'middle', 'dominant-baseline': 'middle' }, gL);
     p.addEventListener('click', () => pick(name, true));
+    /* ป้ายศูนย์พักพิง: วางระดับเขต ใต้ชื่อเขต */
+    const k = nSh(name);
+    if (k) {
+      const by = r >= 15 ? y + (r >= 24 ? 15 : 12) : y - 9, w = k >= 10 ? 40 : 33;
+      const b = el('g', { class: 'sb', transform: `translate(${(x - w / 2).toFixed(1)} ${by.toFixed(1)})` }, gS);
+      el('rect', { width: w, height: 18, rx: 9 }, b);
+      el('use', { href: '#i-house', x: 4, y: 2.5, width: 13, height: 13 }, b);
+      txt(k, { x: w - 6, y: 13.6, 'text-anchor': 'end' }, b);
+      b.addEventListener('click', () => pick(name, true));
+    }
     return { name, d, p };
   });
-  let layer = 'all';
+  /* วงจุดเสี่ยง: ใหญ่ = คำร้องมาก ตัวเลข = อันดับ วาดวงใหญ่ก่อน ให้วงเล็กอยู่บน */
+  [...HOT].sort((a, b) => b.n - a.n).forEach(h => {
+    const g = el('g', { class: 'hs', tabindex: 0, role: 'button', 'aria-label': `จุดเสี่ยงอันดับ ${h.i} แขวง${h.sub} เขต${h.dist} คำร้องสัตว์อันตราย ${h.n} เรื่อง` }, gH);
+    el('circle', { cx: h.x, cy: h.y, r: (4 + Math.sqrt(h.n) * 2.8).toFixed(1) }, g);
+    txt(h.i, { x: h.x, y: h.y + 0.5, 'text-anchor': 'middle', 'dominant-baseline': 'middle' }, g);
+    const go = () => pick(h.dist, true, h.sub);
+    g.addEventListener('click', go);
+    g.addEventListener('keydown', e => { if (e.key === 'Enter' || e.key === ' ') { e.preventDefault(); go(); } });
+    h.g = g;
+  });
+  let layer = 'all', tab = 'A', cur = null, curSub = null;
   const top = k => {
     const sorted = [...D].filter(r => r[k] > 0).sort((a, b) => b[k] - a[k]);
     if (!sorted.length) return [];
     const cut = sorted[Math.min(2, sorted.length - 1)][k], list = sorted.filter(r => r[k] >= cut);
     return list.length <= 5 ? list : sorted.slice(0, 3);
   };
+  const topHot = () => { const cut = HOT[Math.min(2, HOT.length - 1)].n, l = HOT.filter(h => h.n >= cut); return l.length <= 5 ? l : HOT.slice(0, 3); };
+  const paintOv = () => {
+    const hot = layer === 'hot', she = layer === 'shelter';
+    box.dataset.ov = layer;
+    P.forEach(o => { o.p.style.fill = she && nSh(o.name) ? '#21433F' : COL[0]; });
+    $$('#layers button').forEach(b => b.setAttribute('aria-pressed', String(b.dataset.l === layer)));
+    if (hot) {
+      const tot = HOT.reduce((a, h) => a + h.n, 0), all = D.reduce((a, r) => a + r[2], 0);
+      key.innerHTML = `<span class="hk-t">วงกลมแดง = แขวงที่มีคำร้องสัตว์อันตรายช่วงน้ำท่วม 8 เรื่องขึ้นไป · ยิ่งใหญ่ยิ่งมาก · ตัวเลขคืออันดับ</span>
+        <span class="hk-hot">${[8, 12, 19].map(n => `<span><svg viewBox="0 0 30 30" aria-hidden="true"><circle cx="15" cy="15" r="${(4 + Math.sqrt(n) * 2.8) * 0.8}"/></svg>${n} เรื่อง</span>`).join('')}</span>`;
+      note.innerHTML = `<b>จุดเสี่ยงที่ควรเลี่ยง ${HOT.length} แขวง</b> มีคำร้องสัตว์อันตรายรวม ${tot} จาก ${all} เรื่อง · มากที่สุดที่ ${topHot().map(h => `<span class="nw">แขวง${esc(h.sub)} ${h.n}</span>`).join(' · ')} · แตะวงกลมเพื่อดูว่าต้องระวังสัตว์อะไร และศูนย์พักพิงใกล้ที่สุด`;
+    } else {
+      const tot = Object.values(SH).reduce((a, v) => a + v.length, 0);
+      const thin = [...new Set(HOT.filter(h => nSh(h.dist) <= 1).map(h => h.dist))];
+      key.innerHTML = `<span class="hk-t">ป้าย <svg class="hk-ic" viewBox="0 0 32 32" aria-hidden="true"><use href="#i-house"/></svg> ตัวเลข = จำนวนศูนย์พักพิงในเขต วางไว้ระดับเขต ไม่ใช่ตำแหน่งอาคาร · วงแดง = จุดเสี่ยงที่ควรเลี่ยง</span>`;
+      note.innerHTML = `<b>ศูนย์พักพิง ${tot} แห่ง ใน ${Object.keys(SH).length} เขต</b> ตามรายชื่อที่สื่อรวบรวม 26–28 ก.ย. · ` + (HOT.every(h => nSh(h.dist)) ? 'ทุกจุดเสี่ยงอยู่ในเขตที่มีศูนย์พักพิง' : 'บางจุดเสี่ยงอยู่ในเขตที่ไม่พบศูนย์พักพิงในรายชื่อ') + (thin.length ? ` แต่${thin.map(esc).join(' ')} มีในรายชื่อเขตละแห่งเดียว` : '') + ' · เลือกเขตเพื่อดูรายชื่อและเปิดแผนที่นำทาง';
+    }
+  };
   const paint = (anim, job) => {
     const L = LAY[layer];
+    if (L.ov) return paintOv();
+    box.dataset.ov = '';
     P.forEach((o, i) => {
       const c = colOf(L, byName[o.name][L.k]);
       if (anim) { o.p.style.fill = COL[0]; setTimeout(() => { if (!job || job.on) o.p.style.fill = c; }, 150 + rankOf(L.k, byName[o.name][L.k]) * 28); }
@@ -1785,30 +1950,72 @@ document.querySelectorAll('.wanted .poster, #cal span').forEach(c => c.style.set
     $$('#layers button').forEach(b => b.setAttribute('aria-pressed', String(b.dataset.l === layer)));
   };
   [...D].sort((a, b) => a[0].localeCompare(b[0], 'th')).forEach(r => { const o = document.createElement('option'); o.value = r[0]; o.textContent = 'เขต' + r[0]; sel.appendChild(o); });
-  const render = name => {
+  /* การ์ดส่วนจุดเสี่ยงและศูนย์พักพิง */
+  const hotHtml = (name, sub) => {
+    const hs = HOT.filter(h => h.dist === name);
+    if (!hs.length) return '';
+    return `<div class="fc-sec"><h4>จุดเสี่ยงที่ควรเลี่ยง</h4><ul class="avoid">${hs.map(h => {
+      const an = Object.entries(h.a).sort((p, q) => q[1] - p[1]).map(([k, v]) => `${ANAME[k]} ${v}`).join(' · ');
+      return `<li${h.sub === sub ? ' class="on"' : ''}><i>${h.i}</i><span><b>แขวง${esc(h.sub)}</b> สัตว์อันตราย ${h.n} เรื่อง${an ? ` (${an})` : ''}${h.st ? ` · น้ำขัง 3 วันขึ้นไป ${nf(h.st)} เรื่อง` : ''}</span></li>`;
+    }).join('')}</ul><p class="muted sm">เตือนคนในแขวงนี้ให้เลี่ยงการลุยน้ำ ใส่บูท และเคาะรองเท้าก่อนใส่</p></div>`;
+  };
+  const shelHtml = (name, sub) => {
+    const list = SH[name] || [], h = HOT.find(x => x.sub === sub && x.dist === name);
+    const ref = h ? [h.x, h.y] : POS[name];
+    const near = (SF.adj[name] || []).filter(d => nSh(d))
+      .map(d => [d, Math.hypot(POS[d][0] - ref[0], POS[d][1] - ref[1])]).sort((a, b) => a[1] - b[1]).slice(0, 3);
+    const li = nm => `<li><a href="${gmap(nm, name)}" target="_blank" rel="noopener">${esc(nm)}<span>นำทาง ↗</span></a></li>`;
+    return `<div class="fc-sec"><h4>ศูนย์พักพิง${list.length ? ` ${list.length} แห่ง` : ''}</h4>${list.length
+      ? `<ul class="shel">${list.slice(0, 4).map(li).join('')}</ul>${list.length > 4 ? `<details class="shel-more"><summary>ดูอีก ${list.length - 4} แห่ง</summary><ul class="shel">${list.slice(4).map(li).join('')}</ul></details>` : ''}`
+      : '<p class="muted">ไม่พบศูนย์พักพิงของเขตนี้ในรายชื่อที่สื่อรวบรวม 26–28 ก.ย.</p>'}
+      ${near.length ? `<p class="near">${list.length ? 'เขตติดกัน' : 'ศูนย์พักพิงใกล้เคียง'}: ${near.map(([d]) => `<button type="button" data-d="${esc(d)}">${esc(d)} ${nSh(d)} แห่ง</button>`).join('')}</p>` : ''}
+      <p class="muted sm">บางแห่งอาจเต็มหรือปิดแล้ว โทร 1555 หรือดู floodsupport.bangkok.go.th ก่อนเดินทาง</p></div>`;
+  };
+  const render = (name, sub) => {
     const r = byName[name]; if (!r) return;
     const [n, b, f, , , , , st] = r;
     const an = ANI.filter(a => r[a[2]] > 0).sort((p, q) => r[q[2]] - r[p[2]]);
     const fixes = an.filter(a => r[a[2]] >= 2).map(a => FIX[a[0]]);
     if (st >= 50) fixes.push(FIX.stand);
     if (f > 0 && !an.length) fixes.push(FIX.general);
-    card.innerHTML = `
-      <div class="fc-head"><h3>เขต${esc(n)}</h3><span class="chip ${f ? 'up' : 'flat'}">${f ? `อันดับ ${rankOf(2, f)} จาก 50 เขต` : 'ไม่มีคำร้อง'}</span></div>
-      <p class="muted">คำร้องสัตว์อันตรายช่วงน้ำท่วม <b>${f}</b> เรื่อง · 16 วันก่อนหน้า ${b} เรื่อง</p>
-      <div class="fc-sec"><h4>ต้องระวัง</h4>${an.length ? `<ul class="watch">${an.map(([a, nm, k]) => {
+    const tabA = `<div class="fc-sec"><h4>ต้องระวัง</h4>${an.length ? `<ul class="watch">${an.map(([a, nm, k]) => {
         const rk = rankOf(k, r[k]);
-        return `<li><svg viewBox="0 0 120 80" aria-hidden="true"><use href="#${a}"/></svg><span>${nm} <b>${r[k]}</b> เรื่อง</span>${a !== 'centipede' && rk <= 3 ? `<em>จุดเสี่ยงอันดับ ${rk}</em>` : ''}</li>`;
+        return `<li><svg viewBox="0 0 120 80" aria-hidden="true"><use href="#${a}"/></svg><span>${nm} <b>${r[k]}</b> เรื่อง</span>${a !== 'centipede' && rk <= 3 ? `<em>มากเป็นอันดับ ${rk}</em>` : ''}</li>`;
       }).join('')}</ul>` : `<p class="muted">${f ? 'คำร้องเขียนกว้างๆ ว่าสัตว์มีพิษหรือสัตว์เลื้อยคลาน ไม่ได้ระบุชนิด' : 'ช่วงน้ำท่วมไม่มีคำร้องสัตว์อันตรายในเขตนี้ แต่คำร้องน้อยไม่ได้แปลว่าไม่มีอันตราย'}</p>`}
       <p class="fc-stand">${st > 0 ? `มีคำร้องที่แจ้งว่า<b>น้ำขัง 3 วันขึ้นไป ${nf(st)} เรื่อง</b> อันดับ ${rankOf(7, st)} จาก 50 เขต` : 'ไม่มีคำร้องที่แจ้งว่าน้ำขัง 3 วันขึ้นไป'}</p></div>
       ${fixes.length ? `<div class="fc-sec"><h4>ต้องแก้ไข</h4><ul class="fix">${fixes.map(([ic, t]) => `<li><svg viewBox="0 0 64 64" aria-hidden="true"><use href="#${ic}"/></svg><span>${t}</span></li>`).join('')}</ul></div>` : ''}`;
+    const tabB = hotHtml(n, sub) + shelHtml(n, sub);
+    const nh = HOT.filter(h => h.dist === n).length;
+    card.innerHTML = `
+      <div class="fc-head"><h3>เขต${esc(n)}</h3><span class="chip ${f ? 'up' : 'flat'}">${f ? `อันดับ ${rankOf(2, f)} จาก 50 เขต` : 'ไม่มีคำร้อง'}</span></div>
+      <p class="muted">คำร้องสัตว์อันตรายช่วงน้ำท่วม <b>${f}</b> เรื่อง · 16 วันก่อนหน้า ${b} เรื่อง</p>
+      <div class="fc-tabs" role="tablist" aria-label="ข้อมูลของเขต">
+        <button type="button" role="tab" id="fcA" aria-controls="fcPA" aria-selected="${tab === 'A'}" data-t="A">ระวัง · แก้ไข</button>
+        <button type="button" role="tab" id="fcB" aria-controls="fcPB" aria-selected="${tab === 'B'}" data-t="B">${nh ? `<i class="dot" aria-hidden="true"></i>` : ''}จุดเสี่ยง · ศูนย์พักพิง</button>
+      </div>
+      <div class="fc-pane" role="tabpanel" id="fcPA" aria-labelledby="fcA"${tab === 'A' ? '' : ' hidden'}>${tabA}</div>
+      <div class="fc-pane" role="tabpanel" id="fcPB" aria-labelledby="fcB"${tab === 'B' ? '' : ' hidden'}>${tabB}</div>`;
+    card.querySelectorAll('.fc-tabs button').forEach(bt => bt.addEventListener('click', () => {
+      tab = bt.dataset.t;
+      card.querySelectorAll('.fc-tabs button').forEach(x => x.setAttribute('aria-selected', String(x === bt)));
+      $('fcPA').hidden = tab !== 'A'; $('fcPB').hidden = tab !== 'B';
+    }));
+    card.querySelectorAll('.near button').forEach(b => b.addEventListener('click', () => pick(b.dataset.d)));
   };
-  const pick = (name, fromMap) => {
-    sel.value = name; render(name);
+  const pick = (name, fromMap, sub) => {
+    if (sub) tab = 'B';
+    cur = name; curSub = sub || null;
+    sel.value = name; render(name, sub);
+    HOT.forEach(h => h.g.classList.toggle('on', h.sub === sub && h.dist === name));
     const o = P.find(x => x.name === name); if (o) { hl.setAttribute('d', o.d); hl.style.display = ''; }
     if (fromMap && innerWidth < 900) card.scrollIntoView({ behavior: reduce ? 'auto' : 'smooth', block: 'nearest' });
   };
   sel.addEventListener('change', () => pick(sel.value));
-  $$('#layers button').forEach(b => b.addEventListener('click', () => { layer = b.dataset.l; stop(box); paint(false); }));
+  $$('#layers button').forEach(b => b.addEventListener('click', () => {
+    layer = b.dataset.l; stop(box); paint(false);
+    const t = LAY[layer].ov ? 'B' : 'A';
+    if (t !== tab) { tab = t; render(cur, curSub); }
+  }));
   /* มือถือ: แผนที่กว้างกว่าจอ ให้เปิดมาที่ฝั่งตะวันออกซึ่งมีจุดเสี่ยงมากที่สุด */
   const east = () => { if (box.scrollWidth > box.clientWidth) box.scrollLeft = box.scrollWidth - box.clientWidth; };
   requestAnimationFrame(east);

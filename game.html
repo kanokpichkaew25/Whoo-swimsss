@@ -577,6 +577,57 @@ mark.red { background: var(--leech); color: var(--bone); }
   *, *::before, *::after { animation: none !important; transition: none !important; }
 }
 
+/* ===== จุดเสี่ยงที่ควรเลี่ยง + ศูนย์พักพิง ===== */
+.layers .dot { width: 14px; height: 14px; border-radius: 50%; background: var(--leech); flex: none; }
+.layers .lb-shel svg { width: 20px; height: 20px; color: var(--safe); }
+.layers button[aria-pressed="true"].lb-shel svg { color: #2E7A57; }
+.map .hot-g, .map .shel-g { display: none; }
+.map[data-ov="hot"] .hot-g, .map[data-ov="shelter"] .hot-g, .map[data-ov="shelter"] .shel-g { display: inline; }
+.map .hs { cursor: pointer; }
+.map .hs circle { fill: var(--leech); fill-opacity: 0.88; stroke: var(--night); stroke-width: 1.5; }
+.map .hs text { fill: #fff; font-family: var(--font-display); font-weight: 700; font-size: 11px; pointer-events: none; }
+.map .hs:hover circle, .map .hs:focus-visible circle, .map .hs.on circle { stroke: var(--bone); stroke-width: 3; }
+.map .hs:focus { outline: none; }
+.map[data-ov="shelter"] .hs circle { fill: none; stroke: var(--leech); stroke-width: 2.2; }
+.map[data-ov="shelter"] .hs.on circle { stroke: var(--bone); stroke-width: 3; }
+.map[data-ov="shelter"] .hs text { display: none; }
+.map .sb { cursor: pointer; color: var(--night); }
+.map .sb rect { fill: var(--safe); stroke: var(--night); stroke-width: 1; }
+.map .sb text { fill: var(--night); font-family: var(--font-display); font-weight: 700; font-size: 11px; }
+.hk-hot { display: flex; flex-wrap: wrap; align-items: center; gap: 6px 16px; font-size: 14px; }
+.hk-hot span { display: inline-flex; align-items: center; gap: 4px; }
+.hk-hot svg { width: 30px; height: 30px; }
+.hk-hot circle { fill: var(--leech); fill-opacity: 0.88; }
+.hk-ic { width: 16px; height: 16px; color: var(--safe); vertical-align: -2px; }
+.avoid, .shel { list-style: none; padding: 0; margin: 0; display: grid; gap: 8px; }
+.avoid li { display: flex; gap: 10px; align-items: flex-start; font-size: 16.5px; line-height: 1.55; padding: 6px 8px; border-radius: 10px; }
+.avoid li.on { background: rgba(217, 83, 79, 0.14); }
+.avoid li i { flex: none; width: 26px; height: 26px; border-radius: 50%; background: var(--leech); color: #fff; font-style: normal; font-family: var(--font-display); font-weight: 700; font-size: 13.5px; display: grid; place-items: center; margin-top: 1px; }
+.avoid li b { font-family: var(--font-display); }
+.shel a { display: flex; justify-content: space-between; gap: 10px; align-items: baseline; padding: 6px 12px; min-height: 40px; box-sizing: border-box; border: 1px solid rgba(98, 180, 141, 0.35); border-radius: 10px; color: var(--bone); text-decoration: none; font-size: 16px; line-height: 1.45; }
+.shel a span { flex: none; font-size: 14px; color: var(--safe); }
+.shel a:hover { background: rgba(98, 180, 141, 0.1); }
+.shel-more summary { cursor: pointer; color: var(--safe); font-size: 15.5px; padding: 4px 0; }
+.shel-more .shel { margin-top: 6px; }
+.near { display: flex; flex-wrap: wrap; align-items: center; gap: 6px 8px; font-size: 15.5px; margin: 0; color: var(--silt); }
+.near button { min-height: 36px; padding: 2px 12px; border-radius: 20px; border: 1px solid rgba(98, 180, 141, 0.45); background: transparent; color: var(--bone); font: inherit; font-size: 15px; cursor: pointer; }
+.near button:hover { background: rgba(98, 180, 141, 0.12); }
+.muted.sm { font-size: 14.5px; margin: 0; }
+.memos { display: grid; grid-template-columns: repeat(auto-fit, minmax(min(100%, 360px), 1fr)); gap: 16px; max-width: 1100px; }
+.memos .memo { max-width: none; align-content: start; }
+.platform .finder { max-height: calc(100vh - 96px); overflow-y: auto; overscroll-behavior: contain; }
+@media (max-width: 960px) { .platform .finder { max-height: none; overflow: visible; } }
+.map[data-ov="shelter"] .lab.sm { display: none; }
+.map .sb text { font-size: 13px; }
+.fc-tabs { display: grid; grid-template-columns: minmax(0, 0.8fr) minmax(0, 1.2fr); gap: 4px; padding: 4px; border-radius: 12px; background: rgba(233, 227, 211, 0.06); }
+.fc-tabs button { display: inline-flex; align-items: center; justify-content: center; gap: 6px; min-height: 42px; padding: 4px 8px; border: 0; border-radius: 9px; background: transparent; color: var(--silt); font-family: var(--font-display); font-size: 15.5px; cursor: pointer; }
+.fc-tabs button[aria-selected="true"] { background: var(--bone); color: var(--night); font-weight: 600; }
+.fc-tabs .dot { width: 10px; height: 10px; border-radius: 50%; background: var(--leech); flex: none; }
+.fc-pane { display: grid; gap: 16px; }
+.fc-pane[hidden] { display: none; }
+.nw { white-space: nowrap; }
+@media (max-width: 480px) { .fc-tabs button { font-size: 14px; padding: 4px 6px; white-space: nowrap; } }
+
 </style>
 <style>
   /* ===== น้ำด้านหลัง: สูงขึ้นลงตามช่วงเวลาในเกม ===== */
