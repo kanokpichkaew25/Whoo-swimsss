@@ -4,9 +4,9 @@
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
 <title>ใครว่ายมากับน้ำ?</title>
-<meta name="description" content="คำร้อง Traffy Fondue 94,587 เรื่องช่วงน้ำท่วมกรุงเทพฯ 2569 บอกอะไรเรื่องสัตว์อันตราย: คำร้องเรื่องปลิงเพิ่ม 25 เท่า และปิดเรื่องได้ภายใน 3 วันแค่ 1 ใน 10">
+<meta name="description" content="คำร้อง Traffy Fondue 94,587 เรื่องช่วงน้ำท่วมกรุงเทพฯ 2569: สัตว์อะไรเข้ามาใกล้คน พื้นที่ไหนต้องระวังสัตว์อะไร และหน่วยงานต้องแก้อะไรก่อน">
 <meta property="og:title" content="ใครว่ายมากับน้ำ?">
-<meta property="og:description" content="คำร้อง Traffy Fondue 94,587 เรื่องช่วงน้ำท่วมกรุงเทพฯ 2569 บอกอะไรเรื่องสัตว์อันตราย: คำร้องเรื่องปลิงเพิ่ม 25 เท่า และปิดเรื่องได้ภายใน 3 วันแค่ 1 ใน 10">
+<meta property="og:description" content="คำร้อง Traffy Fondue 94,587 เรื่องช่วงน้ำท่วมกรุงเทพฯ 2569: สัตว์อะไรเข้ามาใกล้คน พื้นที่ไหนต้องระวังสัตว์อะไร และหน่วยงานต้องแก้อะไรก่อน">
 <meta property="og:type" content="website">
 <meta name="theme-color" content="#0D181C">
 <link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 64 64'%3E%3Crect width='64' height='64' rx='14' fill='%230D181C'/%3E%3Cpath d='M0 40q8-6 16 0t16 0t16 0t16 0V64H0Z' fill='%232C626B'/%3E%3Cellipse cx='32' cy='29' rx='17' ry='7.5' fill='%23D9534F'/%3E%3Ccircle cx='44' cy='27' r='1.8' fill='%23E9E3D3'/%3E%3C/svg%3E">
@@ -465,6 +465,119 @@ mark.red { background: var(--leech); color: var(--bone); }
 @media (max-width: 480px) {
   .chap-now { font-size: 15px; padding: 6px 12px; }
 }
+/* ===== ฉบับปรับใหม่ (ธ.ค. 2569): 3 คำถาม · สิ่งมีชีวิตที่เข้าใกล้คน · ผังจุดเสี่ยง · แผนที่เฝ้าระวัง ===== */
+.qs3 { list-style: none; padding: 0; margin: 0; display: grid; gap: 10px; max-width: 760px; }
+.qs3 li { display: grid; grid-template-columns: 44px minmax(0, 1fr); align-items: center; gap: 14px; padding: 10px 16px; border: 1px solid var(--line); border-radius: 12px; background: var(--card); font-size: 20px; }
+.qs3 b { display: grid; place-items: center; width: 40px; height: 40px; border-radius: 50%; background: var(--siren); color: var(--night); font-family: var(--font-display); font-size: 20px; }
+.chain { display: grid; grid-template-columns: minmax(0, 1fr) 28px minmax(0, 1fr) 28px minmax(0, 1fr); align-items: stretch; gap: 8px; }
+.chain .link { display: grid; justify-items: center; text-align: center; gap: 4px; padding: 16px 14px; border: 1px solid var(--line); border-radius: 14px; background: var(--card); }
+.chain .link svg { width: 150px; height: 100px; border-radius: 10px; background: rgba(0, 0, 0, 0.18); }
+.chain .link b { font-family: var(--font-display); font-size: 21px; color: var(--siren); }
+.chain .link span { font-size: 16.5px; line-height: 1.5; }
+.chain .arrow { align-self: center; text-align: center; font-size: 26px; color: var(--silt); }
+.chart-t { font-size: 21px; }
+.legend i.dash { width: 18px; height: 0; border-top: 2px dashed var(--bone); border-radius: 0; vertical-align: 3px; }
+#near { --nl: 9.5em; position: relative; display: grid; gap: 8px; padding: 30px 0 30px; overflow: visible; }
+.nb-row { display: grid; grid-template-columns: var(--nl) minmax(0, 1fr); align-items: center; gap: 12px; }
+.nb-n { text-align: right; font-size: 17px; color: var(--silt); }
+.nb-row.d .nb-n { color: var(--bone); font-weight: 600; }
+.nb-t { position: relative; display: flex; align-items: center; gap: 8px; min-height: 30px; }
+.nb-t i { display: block; flex: none; width: var(--w); min-width: 4px; height: 24px; border-radius: 4px; background: var(--silt); opacity: 0.55; transform-origin: left center; transition: transform 0.9s cubic-bezier(0.2, 0.7, 0.2, 1); }
+.nb-row.d .nb-t i { background: var(--leech); opacity: 1; }
+.nb-t b { font-family: var(--font-display); font-size: 18px; white-space: nowrap; }
+.nb-t small { font-size: 14.5px; color: var(--silt); white-space: nowrap; }
+.nb-row:not(.d) .nb-t b { color: var(--silt); font-weight: 500; }
+.nb-refw, .nb-axis { position: absolute; left: calc(var(--nl) + 12px); right: 0; pointer-events: none; }
+.nb-refw { top: 0; bottom: 26px; }
+.nb-ref { position: absolute; top: 0; bottom: 0; width: 0; border-left: 2px dashed rgba(233, 227, 211, 0.7); }
+.nb-ref span { position: absolute; top: 0; left: 8px; font-size: 14px; color: var(--bone); white-space: nowrap; }
+.nb-axis { bottom: 0; height: 22px; }
+.nb-axis span { position: absolute; transform: translateX(-50%); font-size: 13.5px; color: var(--silt); }
+#near.armed .nb-t i { transform: scaleX(0); }
+#near.armed .nb-t b, #near.armed .nb-t small { opacity: 0; }
+.nb-t b, .nb-t small { position: relative; z-index: 1; transition: opacity 0.4s 0.7s; text-shadow: 0 0 3px var(--night), 0 0 6px var(--night), 0 0 10px var(--night); }
+.to-who { font-size: 15px; }
+.memo { display: grid; gap: 8px; max-width: 860px; padding: 18px 22px; border: 1px solid rgba(232, 137, 59, 0.45); border-left: 6px solid var(--siren); border-radius: 4px 14px 14px 4px; background: rgba(232, 137, 59, 0.07); }
+.memo-to { display: inline-flex; align-items: center; gap: 8px; font-family: var(--font-mono); font-size: 14px; letter-spacing: 0.04em; color: var(--siren); }
+.memo-to svg { width: 26px; height: 26px; }
+.memo h3 { font-size: 23px; }
+.memo p { font-size: 18px; max-width: none; }
+.memo .ev { font-size: 15px; color: var(--silt); }
+.plan-t { font-size: 24px; }
+.plan { list-style: none; padding: 0; margin: 0; display: grid; grid-template-columns: repeat(4, minmax(0, 1fr)); gap: 10px; counter-reset: none; }
+.plan li { display: flex; flex-direction: column; gap: 6px; padding: 16px; border: 1px solid var(--line); border-top: 4px solid var(--silt); border-radius: 12px; background: var(--card); }
+.plan li.peak { border-top-color: var(--leech); background: rgba(217, 83, 79, 0.08); }
+.plan .ph { font-family: var(--font-mono); font-size: 14px; color: var(--siren); }
+.plan li.peak .ph { color: #F08A86; }
+.plan b { font-family: var(--font-display); font-size: 19px; line-height: 1.35; }
+.plan p { font-size: 16.5px; line-height: 1.55; }
+.plan small { margin-top: auto; padding-top: 8px; border-top: 1px dashed var(--line); font-size: 14px; color: var(--silt); line-height: 1.5; }
+@media (max-width: 960px) { .plan { grid-template-columns: repeat(2, minmax(0, 1fr)); } }
+@media (max-width: 560px) { .plan { grid-template-columns: minmax(0, 1fr); } .memo { padding: 16px; } .memo h3 { font-size: 21px; } }
+.croc-note { display: flex; align-items: center; gap: 18px; border: 1px dashed rgba(157, 176, 175, 0.5); border-radius: 14px; padding: 14px 20px; background: var(--card); max-width: 820px; }
+.croc-note svg { width: 110px; flex: none; }
+.croc-note p { font-size: 17.5px; }
+.harm { display: grid; grid-template-columns: repeat(4, minmax(0, 1fr)); gap: 12px; }
+.harm-c { display: flex; flex-direction: column; gap: 6px; padding: 16px; border: 1px solid var(--line); border-radius: 14px; background: var(--card); }
+.harm-c svg { width: 84px; }
+.harm-c b { font-family: var(--font-display); font-size: 21px; }
+.harm-c p { font-size: 16px; line-height: 1.55; }
+.harm-c q { margin-top: auto; padding-top: 8px; border-top: 1px dashed var(--line); font-size: 17px; font-weight: 600; quotes: "“" "”"; }
+.harm-c small { font-family: var(--font-mono); font-size: 13px; color: var(--siren); }
+.hotgrid { display: grid; gap: 4px; max-width: 900px; font-size: 16.5px; }
+.hg-row { display: grid; grid-template-columns: 7.5em minmax(70px, 1.4fr) repeat(5, minmax(44px, 1fr)); align-items: center; gap: 4px; }
+.hg-row > span { padding: 6px 6px; }
+.hg-head > span { font-family: var(--font-display); font-weight: 600; font-size: 15px; color: var(--silt); text-align: center; display: grid; justify-items: center; line-height: 1.25; }
+.hg-head > span:first-child { text-align: left; justify-items: start; }
+.hg-head svg { width: 40px; height: 26px; }
+.hg-row [role="rowheader"] { font-family: var(--font-display); font-weight: 600; }
+.hg-tot { position: relative; display: flex; align-items: center; }
+.hg-tot i { position: absolute; left: 6px; top: 50%; height: 18px; transform: translateY(-50%); background: rgba(233, 227, 211, 0.18); border-radius: 3px; max-width: calc(100% - 12px); }
+.hg-tot b { position: relative; padding-left: 8px; font-family: var(--font-display); font-variant-numeric: tabular-nums; }
+.hg-c { text-align: center; border-radius: 8px; font-family: var(--font-display); font-weight: 600; font-variant-numeric: tabular-nums; background: color-mix(in oklab, rgba(217, 83, 79, 0.08), rgba(217, 83, 79, 0.85) calc(var(--a) * 100%)); }
+.hg-c.st { background: color-mix(in oklab, rgba(232, 137, 59, 0.08), rgba(232, 137, 59, 0.8) calc(var(--a) * 100%)); }
+.hg-c.zero { background: transparent; color: rgba(157, 176, 175, 0.5); }
+.hg-c.best { outline: 2px solid var(--bone); outline-offset: -2px; }
+.layers { display: flex; flex-wrap: wrap; gap: 8px; }
+.layers button { display: inline-flex; align-items: center; gap: 6px; min-height: 44px; padding: 4px 16px; border: 1px solid rgba(233, 227, 211, 0.3); border-radius: 30px; background: var(--card); color: var(--bone); font-family: var(--font-display); font-size: 16px; cursor: pointer; }
+.layers button svg { width: 40px; height: 26px; }
+.layers button[aria-pressed="true"] { background: var(--bone); color: var(--night); border-color: var(--bone); }
+.layer-note { font-size: 18px; max-width: none; min-height: 3.4em; }
+.layer-note b { color: var(--siren); }
+.platform { display: grid; grid-template-columns: minmax(0, 1.5fr) minmax(300px, 1fr); gap: 20px; align-items: start; }
+.platform > div:first-child { display: grid; gap: 12px; }
+.platform .finder { position: sticky; top: 76px; }
+.fc-sec { display: grid; gap: 10px; }
+.fc-sec h4 { margin: 0; font-family: var(--font-display); font-size: 18px; color: var(--siren); }
+.watch, .fix { list-style: none; padding: 0; margin: 0; display: grid; gap: 8px; }
+.watch li { display: flex; flex-wrap: wrap; align-items: center; gap: 8px 10px; font-size: 17px; }
+.watch li svg { width: 52px; height: 34px; }
+.watch li b { font-family: var(--font-display); font-size: 19px; }
+.watch li em { font-style: normal; font-size: 14px; padding: 1px 10px; border-radius: 20px; background: rgba(217, 83, 79, 0.2); color: #F08A86; }
+.fix li { display: grid; grid-template-columns: 34px minmax(0, 1fr); gap: 10px; align-items: start; font-size: 16.5px; line-height: 1.55; }
+.fix li svg { width: 32px; height: 32px; }
+@media (max-width: 960px) {
+  .platform { grid-template-columns: minmax(0, 1fr); }
+  .platform .finder { position: static; }
+  .harm { grid-template-columns: repeat(2, minmax(0, 1fr)); }
+}
+@media (max-width: 760px) {
+  .chain { grid-template-columns: minmax(0, 1fr); }
+  .chain .arrow { transform: rotate(90deg); }
+  .harm { grid-template-columns: minmax(0, 1fr); }
+  .croc-note { flex-direction: column; align-items: flex-start; }
+  .hotgrid { font-size: 14px; }
+  .hg-row { grid-template-columns: 5.2em 44px repeat(5, minmax(0, 1fr)); gap: 3px; }
+  .hg-row > span { padding: 5px 2px; }
+  .hg-head > span { font-size: 11.5px; }
+  .hg-head svg { width: 28px; height: 18px; }
+  #near { --nl: 6.2em; }
+  .nb-n { font-size: 15px; }
+  .nb-t small { display: none; }
+  .layers button { font-size: 15px; padding: 4px 12px; }
+  .layer-note { font-size: 17px; }
+}
+
 @media (prefers-reduced-motion: reduce) {
   html { scroll-behavior: auto; }
   *, *::before, *::after { animation: none !important; transition: none !important; }
@@ -479,22 +592,23 @@ mark.red { background: var(--leech); color: var(--bone); }
 <div id="prog" aria-hidden="true"><div class="fill"></div></div>
 
 <nav class="chap" id="chap" aria-label="บทของเรื่อง">
-  <button type="button" class="chap-now" id="chapNow" aria-expanded="false" aria-controls="chapList"><span id="chapNum">บทที่ 1/4</span><b id="chapName">คืนที่น้ำมา</b><svg width="14" height="14" viewBox="0 0 24 24" aria-hidden="true"><path d="M6 9l6 6 6-6" fill="none" stroke="currentColor" stroke-width="2.5" stroke-linecap="round"/></svg></button>
+  <button type="button" class="chap-now" id="chapNow" aria-expanded="false" aria-controls="chapList"><span id="chapNum">บทที่ 1/4</span><b id="chapName">น้ำมา สัตว์ก็มา</b><svg width="14" height="14" viewBox="0 0 24 24" aria-hidden="true"><path d="M6 9l6 6 6-6" fill="none" stroke="currentColor" stroke-width="2.5" stroke-linecap="round"/></svg></button>
   <ol id="chapList" hidden>
-    <li><a href="#p-open">1 · คืนที่น้ำมา</a></li>
-    <li><a href="#ch2">2 · ผู้ต้องสงสัยตัวจริง</a></li>
-    <li><a href="#ch3">3 · น้ำที่ไม่ยอมไป</a></li>
-    <li><a href="#ch4">4 · ใครจะไปถึงก่อน</a></li>
+    <li><a href="#p-open">1 · น้ำมา สัตว์ก็มา</a></li>
+    <li><a href="#ch2">2 · สัตว์อันตราย มาเมื่อไหร่</a></li>
+    <li><a href="#ch3">3 · พื้นที่ไหน ต้องระวังอะไร</a></li>
+    <li><a href="#ch4">4 · ต้องแก้อะไรก่อน</a></li>
     <li><a href="#behind">ที่มาของข้อมูล</a></li>
   </ol>
 </nav>
 
 <main>
 
-<!-- ======================= บทที่ 1 · คืนที่น้ำมา ======================= -->
+<!-- ======================= บทที่ 1 · น้ำมา สัตว์ก็มา ======================= -->
 
-<!-- ===== เปิดเรื่อง: ตัวละคร ===== -->
+<!-- ===== เปิดเรื่อง: คำร้องจริง + 3 คำถาม ===== -->
 <section class="page hero" id="p-open" data-ch="1">
+  <div class="eyebrow to-who">ถึง กรุงเทพมหานคร · รัฐบาล · กรมป้องกันและบรรเทาสาธารณภัย และสำนักงานเขต</div>
   <div class="hero-grid">
     <figure class="hero-art"><svg viewBox="0 0 480 320" role="img" aria-label="ภาพวาดบ้านกลางน้ำท่วมตอนกลางคืน มีคนอยู่ในหน้าต่างที่เปิดไฟ ในน้ำมีงูและปลิง"><use href="#scene-night"/></svg></figure>
     <div class="bubble">
@@ -509,7 +623,12 @@ mark.red { background: var(--leech); color: var(--bone); }
   </div>
   <h1>ใครว่าย<em>มากับน้ำ?</em></h1>
   <p class="lead">คำร้องนี้เป็น 1 ใน <b class="num" data-count="94587" data-now>94,587</b> เรื่องที่คนกรุงเทพฯ ส่งเข้า <button type="button" class="tip" data-tip="แอปที่ให้ทุกคนถ่ายรูปและแจ้งปัญหาในเมืองถึงหน่วยงานได้ทันที เช่น น้ำท่วม ถนนพัง สัตว์เข้าบ้าน แต่ละเรื่องที่แจ้งเรียกว่า “คำร้อง”">Traffy Fondue</button> ช่วง 1 ก.ย.–27 ต.ค. 2569</p>
-  <p class="lead">เราค้นในคำร้องทั้งหมดเพื่อตอบ 2 คำถาม <b>ตอนน้ำท่วม สัตว์อะไรอันตรายจริงๆ</b> และ <b>ความช่วยเหลือไปถึงทันไหม</b></p>
+  <p class="lead">เราค้นคำร้องทั้งหมดเพื่อตอบ 3 คำถาม ที่ผู้รับผิดชอบต้องรู้ก่อนน้ำมาครั้งหน้า</p>
+  <ol class="qs3 rise">
+    <li><b>1</b><span>ตอนน้ำท่วม สัตว์อะไรเข้ามาใกล้คน และอันตรายแค่ไหน</span></li>
+    <li><b>2</b><span>พื้นที่ไหนต้องระวังสัตว์อะไร</span></li>
+    <li><b>3</b><span>ต้องแก้อะไรก่อน</span></li>
+  </ol>
   <div class="scroll-hint" aria-hidden="true"><span>เลื่อนลงเพื่อเริ่มเรื่อง</span><svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round"><path d="M12 5v14M5 13l7 7 7-7"/></svg></div>
 </section>
 
@@ -523,70 +642,34 @@ mark.red { background: var(--leech); color: var(--bone); }
   <details class="how"><summary>ช่วงน้ำท่วม 16 วัน นับยังไง</summary><p>เริ่ม 25 ก.ย. วันที่คำร้องน้ำท่วมกระโดดขึ้นจากระดับปกติ และปิดช่วง 10 ต.ค. วันที่คำร้องลดลงต่ำสุดหลังพีค ทั้งเรื่องเราเทียบ 16 วันนี้กับ 16 วันก่อนหน้า (9–24 ก.ย.) หลัง 10 ต.ค. คำร้องกลับเพิ่มขึ้นอีกช่วงสั้นๆ (855 เรื่องวันที่ 14 ต.ค.)</p></details>
 </section>
 
-<!-- ===== Hook: จระเข้ 566 ตัว? ===== -->
-<section class="page" id="p-croc" data-ch="1">
-  <p class="lead">พอน้ำท่วม สัตว์ตัวแรกที่เรานึกถึงคือ “จระเข้” ลองค้นในคำร้องดู</p>
-  <div class="search"><svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.6" stroke-linecap="round" aria-hidden="true"><circle cx="11" cy="11" r="7"/><line x1="16.5" y1="16.5" x2="21" y2="21"/></svg><span id="q">จระเข้, จรเข้</span><span class="caret" aria-hidden="true"></span></div>
-  <div class="note" id="qStatus" aria-hidden="true">พบ 566 คำร้อง</div>
-  <div class="croc-row">
-    <div class="big num" id="n566">566</div>
-    <svg class="croc-art" viewBox="0 0 140 80" aria-hidden="true"><use href="#croc"/></svg>
+<!-- ===== สิ่งมีชีวิตที่เข้าใกล้คน: คน · สัตว์ · ภัยพิบัติ ===== -->
+<section class="page" id="p-near" data-ch="1">
+  <div class="eyebrow">น้ำมา สัตว์ก็มา · เทียบ 16 วันก่อนน้ำท่วม กับ 16 วันช่วงน้ำท่วม</div>
+  <h2>เมื่อน้ำท่วม สิ่งมีชีวิตอะไรเข้ามาใกล้คน?</h2>
+  <div class="chain rise" role="img" aria-label="ภัยพิบัติ คือน้ำท่วมแล้วขังนาน ทำให้สัตว์หนีน้ำขึ้นบ้านและอาศัยในน้ำขัง คนจึงถูกกัด ติดโรค และออกจากบ้านไม่ได้">
+    <div class="link"><svg viewBox="0 0 160 110" aria-hidden="true"><use href="#scene-stagnant"/></svg><b>ภัยพิบัติ</b><span>น้ำท่วม แล้วขังนานหลายวัน</span></div>
+    <span class="arrow" aria-hidden="true">→</span>
+    <div class="link"><svg viewBox="0 0 160 110" aria-hidden="true"><use href="#scene-climb"/></svg><b>สัตว์</b><span>หนีน้ำขึ้นบ้าน และอาศัยอยู่ในน้ำขัง</span></div>
+    <span class="arrow" aria-hidden="true">→</span>
+    <div class="link"><svg viewBox="0 0 160 110" aria-hidden="true"><use href="#scene-night" width="160" height="110"/></svg><b>คน</b><span>ถูกกัด ติดโรค และไม่กล้าออกจากบ้าน</span></div>
   </div>
-  <h2>กรุงเทพฯ มีจระเข้ 566 ตัว?</h2>
+  <h3 class="chart-t">คำร้องที่พูดถึงสัตว์แต่ละชนิด เพิ่มขึ้นกี่เท่าช่วงน้ำท่วม</h3>
+  <div class="chart" id="near" role="img" aria-label="ปลิงเพิ่ม 25 เท่า จาก 3 เป็น 75 เรื่อง ตะขาบ 4 เท่า ตะกวด 3.5 เท่า ยุง 3.4 เท่า หนู 2.3 เท่า งู 1.7 เท่า แมว 1.6 เท่า แมลงสาบ 1.6 เท่า หมา 1.3 เท่า ส่วนคำร้องทุกประเภทเพิ่ม 2.1 เท่า"></div>
+  <div class="legend"><span><i style="background:var(--leech)"></i>สัตว์อันตราย 4 ชนิดที่เรื่องนี้ติดตาม</span><span><i style="background:var(--silt);opacity:.55"></i>สัตว์อื่นที่มีคนแจ้ง</span><span><i class="dash"></i>คำร้องทุกประเภท ×2.1</span></div>
+  <p class="lead">ปลิงกับตะขาบเพิ่มเร็วกว่าคำร้องโดยรวมหลายเท่า แปลว่า<span class="sweep red">มันมากับน้ำจริงๆ</span> ส่วนหมาและแมวเพิ่มช้ากว่าภาพรวม</p>
+  <div class="croc-note"><svg viewBox="0 0 140 80" aria-hidden="true"><use href="#croc-x"/></svg><p><b>แล้วจระเข้ล่ะ?</b> ค้นคำว่า “จระเข้” เจอ 566 คำร้อง แต่เกือบทั้งหมดคือคำว่า “สัญจรเข้า-ออก” กับชื่อคลอง เจอจระเข้ตัวจริงแค่ 1 ตัว และมันตายแล้ว สัตว์ที่ต้องรับมือจริงจึงเป็นตัวเล็กกว่านั้นมาก</p></div>
+  <aside class="memo rise"><span class="memo-to"><svg viewBox="0 0 64 64" aria-hidden="true"><use href="#i-mega"/></svg>ถึงผู้รับผิดชอบ</span><h3>แผนรับมือน้ำท่วมต้องมีเรื่องสัตว์ตัวเล็กที่มากับน้ำ</h3><p>ปลิง ตะขาบ หนู และงู เพิ่มขึ้นจริงเมื่อน้ำมา ส่วนจระเข้แทบไม่มีตัวจริง งบและกำลังคนจึงควรไปที่บูท เกลือ ชุดปฐมพยาบาล และทีมจับงู มากกว่าไล่ตามข่าวลือ</p><span class="ev">ปลิง 3 → 75 เรื่อง · ตะขาบ 6 → 24 · หนู 29 → 67 · งู 57 → 96 · จระเข้ตัวจริง 1 ตัว</span></aside>
+  <details class="how"><summary>นับอย่างไร</summary><p>นับคำร้องที่พูดถึงสัตว์แต่ละชนิด หลังตัดคำที่ไม่ได้หมายถึงสัตว์ออกแล้ว (ดูวิธีคัดท้ายเรื่อง) เทียบ 16 วันก่อนน้ำท่วม (9–24 ก.ย.) กับ 16 วันช่วงน้ำท่วม (25 ก.ย.–10 ต.ค.) ช่วงเดียวกันคำร้องทุกประเภทเพิ่มจาก 19,488 เป็น 40,737 เรื่อง หรือ 2.1 เท่า ไม่นับปลา เพราะคำร้องส่วนใหญ่เป็นชื่อบ่อตกปลา และไม่นับแมงป่อง เพราะมีแค่ 2 เรื่อง</p></details>
 </section>
 
-<!-- ===== หักมุม: จับผิดคำร้อง (การเตรียมข้อมูล) ===== -->
-<section class="page" id="p-fake" data-ch="1">
-  <div class="eyebrow">หักมุม · ลองจับผิด</div>
-  <h2>คำร้องเหล่านี้พูดถึงสัตว์จริงไหม?</h2>
-  <p class="muted">คอมพิวเตอร์ค้นคำได้เร็ว แต่แยกไม่ออกว่าคำไหนคือสัตว์ ลองช่วยแยกดู</p>
-  <div class="fakes" id="fakes">
-    <div class="fake" data-real="0"><q>…รถไม่สามารถสัญ<mark>จรเข้</mark>า-ออกได้…</q><div class="fake-btns"><button type="button" data-a="1">สัตว์จริง</button><button type="button" data-a="0">ไม่ใช่สัตว์</button></div><p class="fake-why">“จรเข้” ซ่อนอยู่ในคำว่า สัญจรเข้า-ออก แบบนี้มีถึง 553 เรื่อง</p></div>
-    <div class="fake" data-real="0"><q><mark>หนู</mark>เป็นนักเรียน…</q><div class="fake-btns"><button type="button" data-a="1">สัตว์จริง</button><button type="button" data-a="0">ไม่ใช่สัตว์</button></div><p class="fake-why">“หนู” ตรงนี้คือคนที่เขียนคำร้อง เรียกตัวเองว่าหนู</p></div>
-    <div class="fake" data-real="0"><q>…สุนัข<mark>เห่า</mark>เสียงดัง…</q><div class="fake-btns"><button type="button" data-a="1">สัตว์จริง</button><button type="button" data-a="0">ไม่ใช่สัตว์</button></div><p class="fake-why">ระบบเห็นคำว่า “เห่า” แล้วคิดว่าเป็น “งูเห่า” แต่จริงๆ คือหมาเห่า</p></div>
-    <div class="fake" data-real="1"><q>…พบ<mark class="red">จระเข้ตาย</mark> จำนวน 1 ตัว…</q><div class="fake-btns"><button type="button" data-a="1">สัตว์จริง</button><button type="button" data-a="0">ไม่ใช่สัตว์</button></div><p class="fake-why">ตัวนี้จริง คำร้อง 5 ต.ค. ย่านศรีนครินทร์</p></div>
-  </div>
-  <p class="fake-score" id="fakeScore" aria-live="polite"></p>
-
-  <div class="funnel rise">
-    <div><span class="n num" data-count="566" data-delay="300" style="font-size:60px;color:var(--silt);text-decoration:line-through">566</span><small class="muted">เจอคำว่า จระเข้/จรเข้</small></div>
-    <div><span class="n num" data-count="13" data-from="566" data-delay="700" style="font-size:60px;color:var(--silt)">13</span><small class="muted">เป็นคำว่าจระเข้จริงๆ ส่วนใหญ่คือชื่อคลอง</small></div>
-    <div class="funnel-end"><svg viewBox="0 0 140 80" aria-hidden="true"><use href="#croc-x"/></svg><span class="n num heat-siren" data-count="1" data-from="13" data-delay="1100" data-heat="siren" style="font-size:112px">1</span><small class="muted">จระเข้ตัวจริง และมันตายแล้ว</small></div>
-  </div>
-
-  <div class="clean">
-    <p class="clean-t">บทเรียนจากจระเข้: <b>ข้อมูลดิบหลอกเราได้</b> เราจึงคัดคำร้องทั้งหมดใหม่ทีละขั้น</p>
-    <ol class="sieve rise">
-      <li><b class="num" data-count="94587">94,587</b><span>คำร้องทั้งหมดในกรุงเทพฯ</span></li>
-      <li><b class="num" data-count="14105">14,105</b><span>มีคำที่ดูเหมือนชื่อสัตว์</span></li>
-      <li><b class="num" data-count="4996">4,996</b><span>พูดถึงสัตว์จริง หลังตัดคำแบบ “สัญจรเข้า-ออก” “หนูเป็นนักเรียน” “หมาเห่า”</span></li>
-      <li class="hl"><b class="num" data-count="738">738</b><span>พูดถึงสัตว์ที่อันตรายต่อคน: งู ปลิง ตะขาบ แมงป่อง หนู/ฉี่หนู</span></li>
-    </ol>
-    <details class="how"><summary>เราคัดอย่างไร</summary><p>ค้นชื่อสัตว์ 17 กลุ่มด้วยคำค้น แล้วตัดคำที่ไม่ได้หมายถึงสัตว์ออก จากนั้นเลือกเฉพาะสัตว์ที่อันตรายต่อคน 5 กลุ่ม รวมถึงคำร้องที่เขียนกว้างๆ ว่า “สัตว์มีพิษ” หรือ “สัตว์เลื้อยคลาน” ตัวเลขทั้งหมดในเรื่องนี้คือจำนวนคำร้อง ไม่ใช่จำนวนสัตว์จริง และคำร้องหนึ่งเรื่องอาจพูดถึงสัตว์หลายชนิด</p></details>
-  </div>
-</section>
-
-<!-- ======================= บทที่ 2 · ผู้ต้องสงสัยตัวจริง ======================= -->
+<!-- ======================= บทที่ 2 · สัตว์อันตราย มาเมื่อไหร่ ======================= -->
 <header class="chapter" id="ch2" data-ch="2">
   <span class="chapter-n">บทที่ 2 / 4</span>
-  <h2 class="chapter-t">ผู้ต้องสงสัยตัวจริง</h2>
-  <p class="chapter-q">ขณะที่เราเถียงกันเรื่องจระเข้ มีบางอย่างกำลัง<em>ว่ายมากับน้ำ</em></p>
+  <h2 class="chapter-t">สัตว์อันตราย มาเมื่อไหร่</h2>
+  <p class="chapter-q">ในบรรดาสิ่งมีชีวิตที่มากับน้ำ มี 4 ชนิดที่<em>ทำร้ายคนได้จริง</em></p>
 </header>
 
-<!-- ===== ทายสิ ===== -->
-<section class="page" id="p-quiz" data-ch="2">
-  <div class="eyebrow">ทายสิ</div>
-  <h2>ช่วงน้ำท่วม คำร้องเรื่องสัตว์ตัวไหน “เพิ่มขึ้น” มากที่สุด?</h2>
-  <div class="quiz" id="quiz">
-    <button type="button" data-name="งู" data-x="1.7"><svg viewBox="0 0 120 80" aria-hidden="true"><use href="#snake"/></svg><span class="nm">งู</span><span class="x">×1.7</span></button>
-    <button type="button" data-name="หนู" data-x="2.3"><svg viewBox="0 0 120 80" aria-hidden="true"><use href="#rat"/></svg><span class="nm">หนู</span><span class="x">×2.3</span></button>
-    <button type="button" data-name="ตะขาบ" data-x="4"><svg viewBox="0 0 120 80" aria-hidden="true"><use href="#centipede"/></svg><span class="nm">ตะขาบ</span><span class="x">×4</span></button>
-    <button type="button" data-name="ปลิง" data-x="25" class="ans"><svg viewBox="0 0 120 80" aria-hidden="true"><use href="#leech"/></svg><span class="nm">ปลิง</span><span class="x">×25</span></button>
-  </div>
-  <p id="quizMsg" aria-live="polite" class="quiz-msg">แตะเลือกคำตอบ</p>
-</section>
-
-<!-- ===== หมายจับ ===== -->
+<!-- ===== หมายจับ 4 ชนิด + อันตรายอย่างไร ===== -->
 <section class="page" id="p-wanted" data-ch="2">
   <div class="eyebrow">หมายจับ · เทียบ 16 วันก่อนน้ำท่วม กับ 16 วันช่วงน้ำท่วม</div>
   <div class="wanted">
@@ -595,66 +678,18 @@ mark.red { background: var(--leech); color: var(--bone); }
     <div class="poster"><span class="w">WANTED</span><svg viewBox="0 0 120 80" aria-hidden="true"><use href="#centipede"/></svg><span class="who">ตะขาบ</span><span class="k num" style="font-size:44px" data-count="4" data-pre="×" data-delay="700">×4</span><span class="f num">6 → 24 เรื่อง</span></div>
     <div class="poster top"><span class="w">WANTED</span><svg viewBox="0 0 120 80" aria-hidden="true"><use href="#leech"/></svg><span class="who">ปลิงควาย</span><span class="k num" style="font-size:84px" data-count="25" data-pre="×" data-delay="1100" data-dur="900">×25</span><span class="f num">3 → 75 เรื่อง</span></div>
   </div>
-  <p class="lead">ปกติคนกรุงเทพฯ แทบไม่เคยแจ้งเรื่องปลิง ราว 1 เรื่องต่อสัปดาห์ พอน้ำมา กลายเป็น<span class="sweep red">เกือบ 5 เรื่องทุกวัน</span></p>
-  <div class="fact"><svg viewBox="0 0 120 80" aria-hidden="true"><use href="#leech"/></svg><p><b>รู้ไหม?</b> ปลิงกัดไม่เจ็บ เพราะน้ำลายของมันมีสารชา และสารที่ทำให้เลือดไม่แข็งตัว หลายคนจึงรู้ตัวตอนเห็นเลือดไหลไม่หยุดแล้ว</p></div>
-  <details class="how"><summary>×25 คิดจากอะไร</summary><p>คำร้องที่พูดถึงปลิง 16 วันก่อนน้ำท่วมมี 3 เรื่อง ช่วงน้ำท่วม 16 วันมี 75 เรื่อง ช่วงเดียวกันคำร้องทุกประเภทเพิ่มขึ้นราว 2 เท่า สัตว์ที่เพิ่มเร็วกว่าภาพรวมมากคือปลิงและตะขาบ</p></details>
-</section>
-
-<!-- ===== เสียงจากคำร้อง ===== -->
-<section class="page" id="p-voices" data-ch="2">
-  <div class="eyebrow">เสียงจากคำร้อง</div>
-  <h2>ตัวเลขเหล่านี้คือข้อความจริง ที่คนพิมพ์ขอความช่วยเหลือ</h2>
-  <div class="tickets rise">
-    <div class="ticket red"><svg class="t-ico" viewBox="0 0 120 80" aria-hidden="true"><use href="#leech"/></svg><div class="meta"><b>26 ก.ย. 04:43</b><span>สะพานสูง</span></div><q>ผู้อาศัย…โดนปลิงกัดเลือดไหลไม่หยุด</q></div>
-    <div class="ticket red"><svg class="t-ico" viewBox="0 0 120 80" aria-hidden="true"><use href="#snake"/></svg><div class="meta"><b>29 ก.ย. 18:45</b><span>สะพานสูง</span></div><q>คุณลุงข้างบ้านโดนงูกัดค่ะ ตะขาบจะถึงขาแล้วค่ะ ช่วยด้วย</q></div>
-    <div class="ticket red"><svg class="t-ico" viewBox="0 0 120 80" aria-hidden="true"><use href="#snake"/></svg><div class="meta"><b>29 ก.ย. 23:26</b><span>มีนบุรี</span></div><q class="loud">งูอยู่ในห้องน้ำค่ะ</q></div>
-    <div class="ticket red"><svg class="t-ico" viewBox="0 0 120 80" aria-hidden="true"><use href="#rat"/></svg><div class="meta"><b>30 ก.ย. 10:42</b><span>ลาดกระบัง</span></div><q>มีผู้ป่วยโรคฉี่หนู ต้องการยารักษาด่วน</q></div>
+  <div class="harm rise">
+    <div class="harm-c"><svg viewBox="0 0 120 80" aria-hidden="true"><use href="#leech"/></svg><b>ปลิง</b><p>กัดไม่เจ็บ เพราะน้ำลายมีสารชาและสารที่ทำให้เลือดไม่แข็งตัว หลายคนรู้ตัวตอนเลือดไหลไม่หยุดแล้ว</p><q>…โดนปลิงกัดเลือดไหลไม่หยุด</q><small>26 ก.ย. 04:43 · สะพานสูง</small></div>
+    <div class="harm-c"><svg viewBox="0 0 120 80" aria-hidden="true"><use href="#snake"/></svg><b>งู</b><p>หนีน้ำขึ้นบ้าน ซ่อนในห้องน้ำและกองของ ถ้าเป็นงูพิษ คนที่ถูกกัดต้องถึงโรงพยาบาลเร็วที่สุด</p><q>คุณลุงข้างบ้านโดนงูกัดค่ะ</q><small>29 ก.ย. 18:45 · สะพานสูง</small></div>
+    <div class="harm-c"><svg viewBox="0 0 120 80" aria-hidden="true"><use href="#centipede"/></svg><b>ตะขาบ</b><p>หนีน้ำขึ้นมาซ่อนในบ้าน รองเท้า และที่นอน กัดแล้วปวด บวม แดง</p><q>ที่บ้านมีเด็กเล็ก ตะขาบมันขึ้นมาค่ะ ตอนนี้น้ำกำลังเข้าค่ะ</q><small>26 ก.ย. 09:34 · หนองจอก</small></div>
+    <div class="harm-c"><svg viewBox="0 0 120 80" aria-hidden="true"><use href="#rat"/></svg><b>หนู / ฉี่หนู</b><p>เชื้อในฉี่หนูปนอยู่ในน้ำ เข้าทางแผลหรือผิวที่แช่น้ำนาน ทำให้เป็นโรคฉี่หนู</p><q>มีผู้ป่วยโรคฉี่หนู ต้องการยารักษาด่วน</q><small>30 ก.ย. 10:42 · ลาดกระบัง</small></div>
   </div>
-  <p class="note">ตัดบ้านเลขที่และชื่อหมู่บ้านออก เหลือแค่เขตและเวลา</p>
+  <p class="note">คำร้องจริง ตัดบ้านเลขที่และชื่อหมู่บ้านออก เหลือแค่เขตและเวลา</p>
+  <details class="how"><summary>×25 คิดจากอะไร</summary><p>คำร้องที่พูดถึงปลิง 16 วันก่อนน้ำท่วมมี 3 เรื่อง ช่วงน้ำท่วม 16 วันมี 75 เรื่อง ฐานเดิมเล็กมาก จึงแสดงจำนวนเรื่องจริงไว้ใต้ตัวเลขทุกตัว</p></details>
 </section>
-
-<!-- ===== 10 วันในบ้าน ===== -->
-<section class="page" id="p-home" data-ch="2">
-  <div class="eyebrow">10 วันในบ้าน</div>
-  <div class="split">
-    <div class="home-left">
-      <div class="cal" id="cal" aria-hidden="true"><span>1</span><span>2</span><span>3</span><span>4</span><span>5</span><span>6</span><span>7</span><span>8</span><span>9</span><span>10</span></div>
-      <div>
-        <p class="muted groups-lead">คำร้องสัตว์อันตรายที่พูดถึงคนที่ลำบากเป็นพิเศษ</p>
-        <ul class="groups">
-          <li><svg viewBox="0 0 120 120" aria-hidden="true"><use href="#c-kid"/></svg><b class="num" data-count="45">45</b><span>เด็กและนักเรียน</span></li>
-          <li><svg viewBox="0 0 120 120" aria-hidden="true"><use href="#c-elder"/></svg><b class="num" data-count="40">40</b><span>ผู้สูงอายุ</span></li>
-          <li><svg viewBox="0 0 64 64" aria-hidden="true"><use href="#i-meds"/></svg><b class="num" data-count="20">20</b><span>ผู้ป่วย ผู้ป่วยติดเตียง และผู้พิการ</span></li>
-          <li><svg viewBox="0 0 120 120" aria-hidden="true"><use href="#c-adult"/></svg><b class="num" data-count="17">17</b><span>คนที่ต้องลุยน้ำไปทำงานหรือไปเรียน</span></li>
-        </ul>
-        <p class="note groups-note">นับจากคำร้องสัตว์อันตราย 738 เรื่อง คำร้องหนึ่งอาจพูดถึงคนหลายกลุ่ม</p>
-      </div>
-    </div>
-    <div class="letter">
-      <span class="meta">คำร้อง 15 ต.ค. · เขตสะพานสูง · พ่อแม่ที่มีลูก</span>
-      <span>“เราติดอยู่ในบ้าน 10 วัน ออกไปใช้ชีวิตภายนอกไม่ได้เพราะน้ำล้อม</span>
-      <span>เราไม่อยากพาลูกลุยน้ำไปรับ เพราะกลัวสัตว์มีพิษและโรคฉี่หนู</span>
-      <b>ได้แต่อดทนให้มันผ่านไป”</b>
-    </div>
-  </div>
-  <div class="tickets voices rise">
-    <div class="ticket"><div class="meta"><b>26 ก.ย. 09:46</b><span>สายไหม</span><span class="who">ครอบครัวที่มีเด็ก</span></div><q>ตอนนี้มีคนติดอยู่ชั้น 2 เป็นเด็ก 2 คน ผู้ใหญ่ 2 คน… ตอนนี้น้ำท่วมถึงก้นและมีปลิงเยอะ</q></div>
-    <div class="ticket"><div class="meta"><b>27 ก.ย. 11:02</b><span>บางกะปิ</span><span class="who">ผู้สูงอายุ</span></div><q>น้ำท่วมประมาณ 1 เมตร สองวัน มีสัตว์ร้ายคือปลิง ที่บ้านมีผู้สูงอายุ 80 กว่า ออกไปไหนลำบากมาก</q></div>
-    <div class="ticket"><div class="meta"><b>27 ก.ย. 19:19</b><span>ลาดพร้าว</span><span class="who">ผู้ป่วยติดเตียง</span></div><q>เร่งระบายน้ำออกเร็วที่สุด ที่บ้านมีผู้ป่วยติดเตียงค่ะ ต้องฟอกไต</q></div>
-    <div class="ticket"><div class="meta"><b>10 ต.ค. 00:05</b><span>หนองจอก</span><span class="who">คนทำงานกะดึก</span></div><q>พี่สาวทำงานกะดึก เลิกงานเที่ยงคืน ต้องเดินลุยน้ำเข้ามาสูงขนาดเข่า อันตราย</q></div>
-  </div>
-  <h2>สัตว์ไม่ได้ทำร้ายแค่ตอนกัด แต่ทำให้คนทุกวัย<span class="sweep red">ไม่กล้าก้าวออกจากบ้าน</span></h2>
-</section>
-
-<!-- ======================= บทที่ 3 · น้ำที่ไม่ยอมไป ======================= -->
-<header class="chapter" id="ch3" data-ch="3">
-  <span class="chapter-n">บทที่ 3 / 4</span>
-  <h2 class="chapter-t">น้ำที่ไม่ยอมไป</h2>
-  <p class="chapter-q">น้ำท่วมสูงสุดวันที่ 26 ก.ย. แต่ทำไมคำร้องเรื่องสัตว์<em>ยังไม่หยุด?</em></p>
-</header>
 
 <!-- ===== Aha: ภัยมาช้ากว่าน้ำ ===== -->
-<section class="page" id="p-lag" data-ch="3">
+<section class="page" id="p-lag" data-ch="2">
   <h2>หลังน้ำท่วมสูงสุด คำร้องสัตว์อันตรายยังเพิ่มต่ออีก 5 วัน</h2>
   <div class="chart" id="lag" role="img" aria-label="คำร้องสัตว์อันตรายรายวัน พีควันที่ 1 ตุลาคม 34 เรื่อง หลังน้ำท่วมสูงสุดวันที่ 26 กันยายน"></div>
   <p class="swipe">ปัดกราฟไปทางซ้าย–ขวาเพื่อดูทั้งหมด</p>
@@ -666,49 +701,58 @@ mark.red { background: var(--leech); color: var(--bone); }
     <div class="wave peak"><svg viewBox="0 0 160 110" aria-hidden="true"><use href="#scene-stagnant"/></svg><span class="note">ระลอก 2 · วันที่ 4–9</span><h3>น้ำขัง น้ำเน่า</h3><span class="k num" data-count="45" data-pre="×" data-delay="500" data-dur="1400">×45</span><p>คำร้องเรื่องปลิงต่อวัน หนูเพิ่มราว 3 เท่า ช่วงที่คำร้องสัตว์อันตรายสูงที่สุด</p></div>
     <div class="wave ghost"><svg viewBox="0 0 160 110" aria-hidden="true"><use href="#scene-germ"/></svg><span class="note">ระลอก 3 · หลังน้ำลด</span><h3>อันตรายที่มองไม่เห็น</h3><span class="k">1–2 สัปดาห์</span><p>ระยะที่เชื้อ<button type="button" class="tip" data-tip="โรคเลปโตสไปโรซิส ติดจากเชื้อในฉี่หนูที่ปนอยู่ในน้ำ เข้าทางแผลหรือผิวที่แช่น้ำนาน อาการเช่น ไข้สูง ปวดน่อง ตาแดง">โรคฉี่หนู</button>ใช้กว่าจะแสดงอาการ คือตอนที่ทุกคนคิดว่าจบแล้ว</p></div>
   </div>
+  <aside class="memo rise"><span class="memo-to"><svg viewBox="0 0 64 64" aria-hidden="true"><use href="#i-mega"/></svg>ถึงผู้รับผิดชอบ</span><h3>อย่าถอนกำลังหลังวันแรก ช่วงที่ต้องอยู่ในพื้นที่มากที่สุดคือวันที่ 4–9</h3><p>คำร้องสัตว์อันตรายสูงสุดวันที่ 1 ต.ค. หลังน้ำท่วมสูงสุด 5 วัน ถ้าลดทีมลงหลังวันแรก ทีมจะหายไปตอนที่ปลิงและหนูเพิ่มมากที่สุด และหลังน้ำลดยังต้องเตือนเรื่องโรคฉี่หนูต่ออีก 2 สัปดาห์</p><span class="ev">น้ำท่วมสูงสุด 26 ก.ย. · คำร้องสัตว์อันตรายสูงสุด 1 ต.ค. 34 เรื่อง</span></aside>
 </section>
 
-<!-- ===== แผนที่น้ำขังเกิน 3 วัน × สัตว์อันตราย ===== -->
+<!-- ======================= บทที่ 3 · พื้นที่ไหน ต้องระวังอะไร ======================= -->
+<header class="chapter" id="ch3" data-ch="3">
+  <span class="chapter-n">บทที่ 3 / 4</span>
+  <h2 class="chapter-t">พื้นที่ไหน ต้องระวังอะไร</h2>
+  <p class="chapter-q">สัตว์แต่ละชนิดไม่ได้อยู่ทุกที่ <em>แต่ละพื้นที่จึงต้องระวังต่างกัน</em></p>
+</header>
+
+<!-- ===== ผังจุดเสี่ยง: เขต × สัตว์ ===== -->
+<section class="page" id="p-hot" data-ch="3">
+  <div class="eyebrow">ผังจุดเสี่ยง · คำร้องช่วงน้ำท่วม 25 ก.ย.–10 ต.ค.</div>
+  <h2>แต่ละพื้นที่เจอสัตว์ต่างกัน ปลิงมากที่สุดที่<span class="t-leech">หนองจอก</span> งูที่<span class="t-leech">บางเขน</span> หนูที่<span class="t-leech">ดินแดง</span></h2>
+  <div class="hotgrid" id="hotgrid" role="table" aria-label="ผังจำนวนคำร้องสัตว์อันตรายแยกตามเขตและชนิดสัตว์"></div>
+  <p class="note" id="hotNote">ช่องที่มีกรอบ = เขตที่เจอสัตว์ชนิดนั้นมากที่สุด · ตะขาบมีเขตละไม่เกิน 3 เรื่อง จึงไม่จัดอันดับ</p>
+</section>
+
+<!-- ===== แผนที่เฝ้าระวัง: เลือกสัตว์ หรือเลือกเขต ===== -->
 <section class="page" id="p-map" data-ch="3">
-  <p class="lead">ถ้าน้ำขังคือต้นเหตุ ปลิงก็ควรอยู่ตรงที่น้ำขัง ลองดูบนแผนที่</p>
-  <h2>ปลิง <span class="num heat-leech" data-count="67" data-heat="leech">67</span> จาก 75 เรื่อง อยู่ในพื้นที่ที่น้ำขังเกิน 3 วัน</h2>
-  <div class="map-top"><b id="mapDay">วันที่ 16 · 10 ต.ค.</b><span>นับคำร้องสะสมตั้งแต่วันแรกที่น้ำมา</span></div>
-  <div class="map" id="map" role="img" aria-label="แผนที่ 50 เขตของกรุงเทพฯ สีของเขตคือจำนวนคำร้องที่บอกว่าน้ำขัง 3 วันขึ้นไป วงกลมแดงคือคำร้องเรื่องปลิง เขตที่น้ำขังมากที่สุดคือลาดกระบัง ประเวศ สะพานสูง หนองจอก และมีนบุรี ซึ่งเป็นเขตที่มีคำร้องเรื่องปลิงมากด้วย"></div>
-  <p class="swipe">ปัดแผนที่ไปทางซ้าย–ขวาเพื่อดูทั้งหมด</p>
-  <div class="map-ctrl">
-    <button type="button" class="replay" id="mapPlay">เล่นอีกครั้ง</button>
-    <label for="mapDayIn" class="sr">เลือกวันของน้ำท่วม</label>
-    <input type="range" id="mapDayIn" min="1" max="16" step="1" value="16">
+  <div class="eyebrow">แผนที่เฝ้าระวัง · 50 เขต</div>
+  <h2>เลือกสัตว์ หรือเลือกเขต เพื่อดูว่าพื้นที่ไหนต้องระวังอะไร และต้องแก้อะไร</h2>
+  <div class="layers" id="layers" role="group" aria-label="เลือกข้อมูลบนแผนที่">
+    <button type="button" data-l="all" aria-pressed="true">สัตว์อันตรายทั้งหมด</button>
+    <button type="button" data-l="leech" aria-pressed="false"><svg viewBox="0 0 120 80" aria-hidden="true"><use href="#leech"/></svg>ปลิง</button>
+    <button type="button" data-l="snake" aria-pressed="false"><svg viewBox="0 0 120 80" aria-hidden="true"><use href="#snake"/></svg>งู</button>
+    <button type="button" data-l="centipede" aria-pressed="false"><svg viewBox="0 0 120 80" aria-hidden="true"><use href="#centipede"/></svg>ตะขาบ</button>
+    <button type="button" data-l="rat" aria-pressed="false"><svg viewBox="0 0 120 80" aria-hidden="true"><use href="#rat"/></svg>หนู / ฉี่หนู</button>
+    <button type="button" data-l="stand" aria-pressed="false">น้ำขัง 3 วันขึ้นไป</button>
   </div>
-  <p class="readout" id="mapRead" aria-live="polite">แตะเขตบนแผนที่เพื่อดูตัวเลข หรือเลื่อนแถบเพื่อดูทีละวัน</p>
-  <div class="heatkey">
-    <span class="hk-t">สีของเขต = คำร้องที่บอกว่าน้ำขัง 3 วันขึ้นไป</span>
-    <span class="hk-row"><i style="background:#1D2F34"></i><i style="background:#3D3A2C"></i><i style="background:#6E4F26"></i><i style="background:#A86A2B"></i><i style="background:#DB8A3A"></i><i style="background:#F6C76E"></i></span>
-    <span class="hk-lab"><span>0</span><span>1–49</span><span>50–99</span><span>100–199</span><span>200–349</span><span>350+</span></span>
-    <span class="hk-dot"><svg viewBox="0 0 24 24" aria-hidden="true"><circle cx="12" cy="12" r="9" fill="#D9534F" stroke="#0D181C" stroke-width="1.5"/></svg>วงกลมแดง = คำร้องเรื่องปลิง ตัวเลขในวงคือจำนวนเรื่อง</span>
+  <p class="layer-note" id="layerNote" aria-live="polite"></p>
+  <div class="platform">
+    <div>
+      <div class="map" id="map" role="img" aria-label="แผนที่ 50 เขตของกรุงเทพฯ สีของเขตคือจำนวนคำร้องช่วงน้ำท่วมตามข้อมูลที่เลือก"></div>
+      <p class="swipe">ปัดแผนที่ไปทางซ้าย–ขวาเพื่อดูทั้งหมด</p>
+      <div class="heatkey" id="mapKey"></div>
+    </div>
+    <div class="finder" id="finder">
+      <label for="dSel" class="finder-q">เลือกเขต หรือแตะบนแผนที่</label>
+      <select id="dSel"></select>
+      <div class="finder-card" id="dCard" aria-live="polite"></div>
+    </div>
   </div>
-  <details class="how"><summary>แผนที่นี้ทำยังไง</summary><p>ช่วงน้ำท่วม 25 ก.ย.–10 ต.ค. มีคำร้อง 3,336 เรื่องที่ระบุว่าน้ำขัง 3 วันขึ้นไป มากที่สุดที่ลาดกระบัง ประเวศ สะพานสูง หนองจอก และมีนบุรี เส้นแบ่งเขตบนแผนที่เป็นค่าประมาณ เราคำนวณจากพิกัดของคำร้องทั้ง 94,587 เรื่องที่ระบุว่าอยู่เขตไหน จึงอาจไม่ตรงกับแผนที่ทางการทุกจุด ส่วนตัวเลข 67 จาก 75 ในหัวข้อ นับละเอียดกว่ารายเขต โดยแบ่งเมืองเป็นช่องละราว 900 × 900 เมตร แล้วดูว่าคำร้องเรื่องปลิงอยู่ในช่องที่มีคนแจ้งว่าน้ำขัง 3 วันขึ้นไปหรือไม่</p></details>
+  <aside class="memo rise"><span class="memo-to"><svg viewBox="0 0 64 64" aria-hidden="true"><use href="#i-mega"/></svg>ถึงผู้รับผิดชอบ</span><h3>เริ่มจาก 5 เขตฝั่งตะวันออกที่น้ำขังนานที่สุด</h3><p>ลาดกระบัง ประเวศ สะพานสูง หนองจอก และมีนบุรี มีคำร้องสัตว์อันตรายรวมกัน 100 จาก 332 เรื่อง หรือเกือบ 1 ใน 3 ของทั้งเมือง ใช้แผนที่นี้กำหนดว่าเขตไหนต้องได้ทีมแบบไหนก่อน และส่งต่อให้สำนักงานเขตใช้เตือนคนในพื้นที่</p><span class="ev">คำร้องที่แจ้งว่าน้ำขัง 3 วันขึ้นไป 5 เขตนี้รวมกัน 2,064 จาก 3,336 เรื่อง</span></aside>
+  <details class="how"><summary>แผนที่นี้ทำยังไง</summary><p>นับคำร้องช่วงน้ำท่วม 25 ก.ย.–10 ต.ค. แยกตามเขตและชนิดสัตว์ “สัตว์อันตรายทั้งหมด” รวมคำร้องที่เขียนกว้างๆ ว่าสัตว์มีพิษหรือสัตว์เลื้อยคลานด้วย ส่วน “น้ำขัง 3 วันขึ้นไป” คือคำร้องที่แจ้งว่าน้ำท่วมมาแล้ว 3 วันขึ้นไป มีทั้งหมด 3,336 เรื่อง เส้นแบ่งเขตเป็นค่าประมาณที่คำนวณจากพิกัดของคำร้อง จึงอาจไม่ตรงกับแผนที่ทางการทุกจุด ตัวเลข 67 จาก 75 เรื่องของปลิง นับละเอียดกว่ารายเขต โดยแบ่งเมืองเป็นช่องละราว 900 × 900 เมตร แล้วดูว่าคำร้องเรื่องปลิงอยู่ในช่องที่มีคนแจ้งว่าน้ำขัง 3 วันขึ้นไปหรือไม่ เขตที่คำร้องน้อยไม่ได้แปลว่าไม่มีอันตราย เพราะเขตที่คนใช้ Traffy Fondue มากจะมีคำร้องมากตามไปด้วย</p></details>
 </section>
 
-<!-- ===== รายเขต + ค้นหาเขตของคุณ ===== -->
-<section class="page" id="p-district" data-ch="3">
-  <div class="eyebrow">ก่อน · ช่วงน้ำท่วม รายเขต</div>
-  <h2><span class="num" data-count="33">33</span> จาก 50 เขตเจอสัตว์อันตรายมากขึ้น หนองจอกเพิ่มมากที่สุด จาก 5 เป็น <span class="num heat-leech" data-count="31" data-from="5" data-heat="leech">31</span> เรื่อง</h2>
-  <div class="chart" id="dumbbell" role="img" aria-label="คำร้องสัตว์อันตรายก่อนและช่วงน้ำท่วม 14 เขตที่มีคำร้องมากที่สุด"></div>
-  <p class="swipe">ปัดกราฟไปทางซ้าย–ขวาเพื่อดูทั้งหมด</p>
-  <p class="hint">แตะชื่อเขตในกราฟ หรือเลือกเขตของคุณด้านล่าง</p>
-  <div class="finder" id="finder">
-    <label for="dSel" class="finder-q">เขตของคุณเป็นยังไง?</label>
-    <select id="dSel"></select>
-    <div class="finder-card" id="dCard" aria-live="polite"></div>
-  </div>
-</section>
-
-<!-- ======================= บทที่ 4 · ใครจะไปถึงก่อน ======================= -->
+<!-- ======================= บทที่ 4 · ต้องแก้อะไรก่อน ======================= -->
 <header class="chapter" id="ch4" data-ch="4">
   <span class="chapter-n">บทที่ 4 / 4</span>
-  <h2 class="chapter-t">ใครจะไปถึงก่อน</h2>
-  <p class="chapter-q">เรารู้แล้วว่าภัยมาเมื่อไหร่ และอยู่ที่ไหน คำถามต่อไปคือ<em>ความช่วยเหลือไปถึงทันไหม?</em></p>
+  <h2 class="chapter-t">ต้องแก้อะไรก่อน</h2>
+  <p class="chapter-q">เรารู้แล้วว่าสัตว์อะไรมา มาเมื่อไหร่ และอยู่ที่ไหน คำถามต่อไปคือ<em>ความช่วยเหลือไปถึงทันไหม?</em></p>
 </header>
 
 <!-- ===== ช่องว่าง: ทายก่อน แล้วเฉลย ===== -->
@@ -738,12 +782,12 @@ mark.red { background: var(--leech); color: var(--bone); }
       <div><b class="num t-siren">141</b><small>ยังไม่ปิด</small></div>
     </div>
     <p class="urgent"><b>ทุกวันที่ช้าไป</b> มีคำร้องเรื่องสัตว์อันตรายใหม่เข้ามาราว <b class="num" data-count="21">21</b> เรื่อง <span class="muted">(332 เรื่องใน 16 วันของน้ำท่วม)</span></p>
-    <p class="lead">จำคำร้องจากบทที่ 2 ได้ไหม? นี่คือสถานะของพวกเขา ณ 27 ต.ค.</p>
+    <p class="lead">คำร้องทั้ง 4 เรื่องในบทที่ 2 สถานะ ณ 27 ต.ค. เป็นแบบนี้</p>
     <div class="tickets">
-      <div class="ticket red"><div class="meta"><b>26 ก.ย. 04:43</b><span class="status"><i></i>กำลังดำเนินการ</span></div><q>โดนปลิงกัดเลือดไหลไม่หยุด</q></div>
-      <div class="ticket red"><div class="meta"><b>29 ก.ย. 18:45</b><span class="status"><i></i>กำลังดำเนินการ</span></div><q>คุณลุงข้างบ้านโดนงูกัดค่ะ</q></div>
-      <div class="ticket red"><div class="meta"><b>30 ก.ย. 10:42</b><span class="status"><i></i>รอรับเรื่อง</span></div><q>มีผู้ป่วยโรคฉี่หนู ต้องการยารักษาด่วน</q></div>
-      <div class="ticket ok"><div class="meta"><b>29 ก.ย. 23:26</b><span class="status ok"><i></i>ปิดเรื่องใน 1 วัน</span></div><q>งูอยู่ในห้องน้ำค่ะ</q></div>
+      <div class="ticket red"><div class="meta"><b>26 ก.ย. 04:43</b><span>ปลิง</span><span class="status"><i></i>กำลังดำเนินการ</span></div><q>โดนปลิงกัดเลือดไหลไม่หยุด</q></div>
+      <div class="ticket red"><div class="meta"><b>29 ก.ย. 18:45</b><span>งู</span><span class="status"><i></i>กำลังดำเนินการ</span></div><q>คุณลุงข้างบ้านโดนงูกัดค่ะ</q></div>
+      <div class="ticket red"><div class="meta"><b>26 ก.ย. 09:34</b><span>ตะขาบ</span><span class="status"><i></i>กำลังดำเนินการ</span></div><q>ที่บ้านมีเด็กเล็ก ตะขาบมันขึ้นมาค่ะ</q></div>
+      <div class="ticket red"><div class="meta"><b>30 ก.ย. 10:42</b><span>หนู / ฉี่หนู</span><span class="status"><i></i>รอรับเรื่อง</span></div><q>มีผู้ป่วยโรคฉี่หนู ต้องการยารักษาด่วน</q></div>
     </div>
     <p class="lead">กว่าคำร้องครึ่งหนึ่งจะปิด น้ำก็ลดไปแล้ว แต่<span class="sweep red">ปลิงกับงูไม่ได้รอใคร</span></p>
     <details class="how"><summary>สถานะในระบบหมายถึงอะไร</summary><p>เป็นสถานะในระบบ Traffy ณ วันที่ได้ข้อมูล (27 ต.ค.) “กำลังดำเนินการ” อาจมีคนไปช่วยแล้วแต่ยังไม่ปิดเรื่อง และ “เสร็จสิ้น” คือปิดเรื่อง ไม่ได้แปลว่าแก้ปัญหาได้เสมอ</p></details>
@@ -754,46 +798,25 @@ mark.red { background: var(--leech); color: var(--bone); }
 <section class="page" id="p-asks" data-ch="4">
   <div class="eyebrow">ถึง รัฐบาล · กรุงเทพมหานคร · กรมป้องกันและบรรเทาสาธารณภัย</div>
   <p class="goal">ทุกคำร้องสัตว์อันตรายในพื้นที่น้ำขังเกิน 3 วัน ต้องมีคนไปถึง<span class="sweep">ภายใน 72 ชั่วโมง</span></p>
-  <ol class="asks rise">
-    <li><svg viewBox="0 0 64 64" aria-hidden="true"><use href="#i-clock"/></svg><h3>นาฬิกา 72 ชั่วโมง</h3><p>พื้นที่ที่น้ำขังครบ 3 วัน ให้สูบน้ำ ส่งทีมจับสัตว์ และแจกบูทก่อนที่อื่น</p><span class="ev">ปลิงช่วงวันที่ 4–9 สูงกว่าปกติราว 45 เท่า และ 89% อยู่ในพื้นที่น้ำขังเกิน 3 วัน</span></li>
-    <li><svg viewBox="0 0 64 64" aria-hidden="true"><use href="#i-elder"/></svg><h3>รู้ก่อนว่าบ้านไหนต้องการความช่วยเหลือ</h3><p>ทำทะเบียนบ้านที่มีเด็กเล็ก ผู้สูงอายุ ผู้ป่วยติดเตียง และผู้พิการในเขตเสี่ยง แล้วเข้าถึงบ้านเหล่านี้เป็นลำดับแรก</p><span class="ev">คำร้องสัตว์อันตรายพูดถึงเด็ก 45 เรื่อง ผู้สูงอายุ 40 เรื่อง ผู้ป่วยและผู้พิการ 20 เรื่อง</span></li>
-    <li><svg viewBox="0 0 64 64" aria-hidden="true"><use href="#i-team"/></svg><h3>ให้ทุกภาคส่วนร่วมมือกันในการรับมือเรื่องร้องเรียน</h3><p>หน่วยงานรัฐ สำนักงานเขต หน่วยแพทย์ และชุมชน ร่วมกันตอบคำร้องเรื่องสัตว์อันตรายให้เร็วขึ้น โดยเฉพาะช่วงวันที่ 4–9</p><span class="ev">ปิดเรื่องได้ภายใน 3 วันเพียง 1 ใน 10</span></li>
-    <li><svg viewBox="0 0 64 64" aria-hidden="true"><use href="#i-mega"/></svg><h3>อย่าหยุดเตือนเมื่อน้ำลด</h3><p>สื่อสารเรื่องโรคฉี่หนูต่ออีกอย่างน้อย 2 สัปดาห์หลังน้ำลด</p><span class="ev">คำร้องเรื่องฉี่หนูแทบหายไปหลัง 2 ต.ค. ทั้งที่อาการเพิ่งเริ่มแสดง</span></li>
+  <h3 class="plan-t">แผนรับมือสัตว์อันตราย 4 ช่วงเวลา</h3>
+  <ol class="plan rise">
+    <li><span class="ph">ก่อนน้ำมา</span><b>เตรียมของและรายชื่อ</b><p>กระจายบูท เกลือ และชุดปฐมพยาบาลไปไว้ที่เขตเสี่ยง ทำทะเบียนบ้านที่มีเด็กเล็ก ผู้สูงอายุ ผู้ป่วย และผู้พิการ</p><small>ที่ไหน: 5 เขตที่น้ำขังนานที่สุด</small></li>
+    <li><span class="ph">วันที่ 1–3</span><b>สัตว์หนีน้ำขึ้นบ้าน</b><p>ให้สายด่วน 199 พร้อมรับเรื่องงูเต็มกำลัง ส่งทีมจับงูประจำพื้นที่ และเตือนให้เคาะรองเท้าและเช็กที่นอน</p><small>คำร้องเรื่องตะขาบต่อวันสูงกว่าปกติ 8 เท่า · ที่ไหน: เขตที่มีคำร้องเรื่องงูมาก เช่น บางเขน บางกะปิ สายไหม</small></li>
+    <li class="peak"><span class="ph">วันที่ 4–9</span><b>น้ำขัง ช่วงอันตรายที่สุด</b><p>สูบน้ำที่ขังเกิน 3 วัน ตั้งจุดปฐมพยาบาลเรื่องปลิง และเริ่มนาฬิกา 72 ชั่วโมงสำหรับทุกคำร้องสัตว์อันตราย</p><small>ปลิงสูงกว่าปกติราว 45 เท่า · ที่ไหน: หนองจอก มีนบุรี ลาดกระบัง</small></li>
+    <li><span class="ph">หลังน้ำลด 1–2 สัปดาห์</span><b>โรคฉี่หนูเริ่มแสดงอาการ</b><p>เฝ้าระวังคนที่มีไข้ ปวดน่อง ตาแดง หลังลุยน้ำ และเตือนต่อแม้น้ำลดแล้ว</p><small>ที่ไหน: เขตที่น้ำขังนาน และเขตที่มีคำร้องเรื่องหนูมาก เช่น ดินแดง</small></li>
   </ol>
-</section>
+  <h3 class="plan-t">ข้อเสนอเชิงนโยบาย</h3>
+  <ol class="asks rise">
+    <li><svg viewBox="0 0 64 64" aria-hidden="true"><use href="#i-clock"/></svg><h3>นาฬิกา 72 ชั่วโมง</h3><p>พื้นที่ที่น้ำขังครบ 3 วัน ให้สูบน้ำ ส่งทีมจับสัตว์ และแจกบูทก่อนที่อื่น โดยเฉพาะช่วงวันที่ 4–9</p><span class="ev">ปลิงช่วงวันที่ 4–9 สูงกว่าปกติราว 45 เท่า และ 89% อยู่ในพื้นที่น้ำขังเกิน 3 วัน</span></li>
+    <li><svg viewBox="0 0 64 64" aria-hidden="true"><use href="#i-db"/></svg><h3>ส่งทีมให้ตรงสัตว์ ตรงพื้นที่</h3><p>ใช้แผนที่เฝ้าระวังวางกำลังล่วงหน้า สูบน้ำขังและตั้งจุดปฐมพยาบาลเรื่องปลิงที่หนองจอก มีนบุรี ลาดกระบัง ทีมจับงูที่บางเขน บางกะปิ สายไหม และเฝ้าระวังโรคฉี่หนูในเขตที่มีคำร้องเรื่องหนูมาก เช่น ดินแดง</p><span class="ev">คำร้องเรื่องปลิง 39 จาก 75 เรื่องอยู่ในแค่ 3 เขต</span></li>
+    <li><svg viewBox="0 0 64 64" aria-hidden="true"><use href="#i-team"/></svg><h3>ให้ทุกภาคส่วนร่วมมือกันในการรับมือเรื่องร้องเรียน</h3><p>หน่วยงานรัฐ สำนักงานเขต หน่วยแพทย์ และชุมชน ร่วมกันตอบคำร้องเรื่องสัตว์อันตรายให้เร็วขึ้น และรู้ก่อนว่าบ้านไหนมีเด็กเล็ก ผู้สูงอายุ ผู้ป่วยติดเตียง หรือผู้พิการ</p><span class="ev">ปิดเรื่องได้ภายใน 3 วันเพียง 1 ใน 10 · คำร้องพูดถึงเด็ก 45 เรื่อง ผู้สูงอายุ 40 เรื่อง ผู้ป่วยและผู้พิการ 20 เรื่อง</span></li>
+    <li><svg viewBox="0 0 64 64" aria-hidden="true"><use href="#i-mega"/></svg><h3>อย่าหยุดเตือนเมื่อน้ำลด</h3><p>เตือนประชาชนรายเขตตามชนิดสัตว์ที่ต้องระวัง และสื่อสารเรื่องโรคฉี่หนูต่ออีกอย่างน้อย 2 สัปดาห์หลังน้ำลด</p><span class="ev">คำร้องเรื่องฉี่หนูแทบหายไปหลัง 2 ต.ค. ทั้งที่อาการเพิ่งเริ่มแสดง</span></li>
+  </ol>
 
-<!-- ===== ถึงทุกคน: เช็กความพร้อม ===== -->
-<section class="page" id="p-ready" data-ch="4">
-  <div class="eyebrow">ถึงคนกรุงเทพฯ ทุกคน</div>
-  <h2>บ้านคุณพร้อมรับน้ำแค่ไหน?</h2>
-  <p class="muted">ระหว่างรอความช่วยเหลือ ดูแลตัวเองและเพื่อนบ้านให้ได้ แตะข้อที่บ้านคุณทำแล้วหรือรู้วิธีแล้ว ทำด้วยกันได้ทั้งเด็กและผู้ใหญ่</p>
-  <div class="meter" aria-live="polite"><div class="meter-top"><b id="rScore">0 / 12</b><span id="rMsg">เริ่มแตะข้อแรกได้เลย</span></div><div class="meter-bar"><i id="rBar"></i></div></div>
-  <div class="ready" id="ready">
-    <section style="--c:var(--silt)"><h3>ก่อนน้ำมา</h3>
-      <button type="button" aria-pressed="false"><svg viewBox="0 0 64 64" aria-hidden="true"><use href="#i-boots"/></svg><span>เตรียมบูท ถุงมือ เกลือ ไฟฉาย</span></button>
-      <button type="button" aria-pressed="false"><svg viewBox="0 0 64 64" aria-hidden="true"><use href="#i-toilet"/></svg><span>ปิดฝาชักโครก ใส่ตะแกรงปลายท่อห้องน้ำชั้นล่าง</span></button>
-      <button type="button" aria-pressed="false"><svg viewBox="0 0 64 64" aria-hidden="true"><use href="#i-phone"/></svg><span>เซฟเบอร์ 199 (สัตว์เข้าบ้าน) และ 1669 (เจ็บป่วยฉุกเฉิน)</span></button>
-      <button type="button" aria-pressed="false"><svg viewBox="0 0 64 64" aria-hidden="true"><use href="#i-neighbor"/></svg><span>รู้ว่าเพื่อนบ้านคนไหนอยู่ลำพัง</span></button>
-    </section>
-    <section style="--c:var(--siren)"><h3>ระหว่างน้ำท่วม</h3>
-      <button type="button" aria-pressed="false"><svg viewBox="0 0 64 64" aria-hidden="true"><use href="#i-night"/></svg><span>ไม่ลุยน้ำตอนกลางคืน</span></button>
-      <button type="button" aria-pressed="false"><svg viewBox="0 0 64 64" aria-hidden="true"><use href="#i-bandage"/></svg><span>ปิดแผลก่อนลุย ล้างตัวทันทีหลังลุย</span></button>
-      <button type="button" aria-pressed="false"><svg viewBox="0 0 64 64" aria-hidden="true"><use href="#i-salt"/></svg><span>ปลิงเกาะ อย่ากระชาก ใช้เกลือให้หลุดเอง แล้วกดแผล</span></button>
-      <button type="button" aria-pressed="false"><svg viewBox="0 0 120 80" aria-hidden="true"><use href="#snake"/></svg><span>งูกัด อยู่นิ่ง ดาม ห้ามขันชะเนาะ รีบไปโรงพยาบาล</span></button>
-    </section>
-    <section style="--c:var(--safe)"><h3>หลังน้ำลด</h3>
-      <button type="button" aria-pressed="false"><svg viewBox="0 0 64 64" aria-hidden="true"><use href="#i-calendar"/></svg><span>จดไว้ว่าลุยน้ำวันไหน</span></button>
-      <button type="button" aria-pressed="false"><svg viewBox="0 0 64 64" aria-hidden="true"><use href="#i-thermo"/></svg><span>2 สัปดาห์ถัดมา ถ้ามีไข้ ปวดน่อง ตาแดง บอกหมอว่าเคยลุยน้ำ</span></button>
-      <button type="button" aria-pressed="false"><svg viewBox="0 0 64 64" aria-hidden="true"><use href="#i-pill"/></svg><span>ไม่ซื้อยาป้องกันฉี่หนูกินเอง</span></button>
-      <button type="button" aria-pressed="false"><svg viewBox="0 0 64 64" aria-hidden="true"><use href="#i-trash"/></svg><span>ระวังงูในกองขยะ และซากสัตว์ในท่อ</span></button>
-    </section>
-  </div>
-  <p class="note">ไม่รู้ว่า “ขันชะเนาะ” คืออะไร? <button type="button" class="tip" data-term="ขันชะเนาะ" data-tip="การใช้เชือกหรือผ้ารัดแน่นเหนือแผล ทำให้เลือดไปเลี้ยงไม่ได้ อาจทำให้อวัยวะเสียหาย จึงห้ามทำเมื่อถูกงูกัด">แตะดู</button></p>
-
-  <!-- ช่องเกม: ลิงก์ไป game.html -->
+  <!-- ช่องเกม: ลิงก์ไป game.html (เครื่องมือสื่อสารกับประชาชน) -->
   <a class="gamecard" href="game.html">
     <svg viewBox="0 0 64 64" aria-hidden="true"><use href="#i-game"/></svg>
-    <span class="gc-text"><b>เกม: เอาตัวรอด 16 วัน</b><span>เลือกวัยของคุณ แล้วลองตัดสินใจว่าจะรอดจากปลิง งู ตะขาบ และฉี่หนูได้ไหม</span></span>
+    <span class="gc-text"><b>เครื่องมือสื่อสารกับประชาชน: เกมเอาตัวรอด 16 วัน</b><span>สอนวิธีป้องกันและปฐมพยาบาลเมื่อเจอปลิง งู ตะขาบ และหนู เล่นได้ทุกวัย หน่วยงาน สำนักงานเขต และโรงเรียนนำไปใช้ได้ทันที</span></span>
     <span class="gc-go">เล่นเกม →</span>
   </a>
 </section>
@@ -803,13 +826,11 @@ mark.red { background: var(--leech); color: var(--bone); }
   <figure class="end-art"><svg viewBox="0 0 480 320" role="img" aria-label="บ้านหลังเดิมกลางน้ำ มีปลิงเกาะผนัง และเรือกู้ภัยกำลังมุ่งหน้ามา"><use href="#scene-night"/><use href="#boat" x="14" y="198" width="112" height="56"/></svg></figure>
   <p class="lead">ย้อนกลับไปคืนวันที่ 26 ก.ย. ผู้สูงอายุวัย 80 ปีคนนั้นขอแค่อาหาร และได้ไปอยู่กับลูกสาว</p>
   <h2>ถึงผู้มีอำนาจ: ครั้งหน้า จะไปถึงก่อนวันที่ 4 ได้ไหม?</h2>
-  <h2 class="q2">ถึงทุกคน: ครั้งหน้า เราจะพร้อมกว่านี้ไหม?</h2>
   <p class="lead">ครั้งหน้า ใครจะไปถึงบ้านหลังนั้นก่อน <span class="sweep red">ระหว่างปลิง หรือความช่วยเหลือ</span></p>
   <p class="muted">94,587 คำร้อง คือ 94,587 ครั้งที่ใครสักคนขอให้มีคนได้ยิน</p>
   <div class="cta-row">
-    <a class="cta-btn primary" href="https://www.traffy.in.th/" target="_blank" rel="noopener"><svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M21 15a2 2 0 0 1-2 2H7l-4 4V5a2 2 0 0 1 2-2h14a2 2 0 0 1 2 2z"/></svg>แจ้งปัญหาใน Traffy Fondue</a>
-    <a class="cta-btn" href="tel:199"><b>199</b> งูหรือสัตว์อันตรายเข้าบ้าน</a>
-    <a class="cta-btn" href="tel:1669"><b>1669</b> เจ็บป่วยฉุกเฉิน</a>
+    <a class="cta-btn primary" href="#p-map">ดูแผนที่เฝ้าระวังอีกครั้ง</a>
+    <a class="cta-btn" href="game.html">เปิดเกมสำหรับประชาชน</a>
   </div>
 </section>
 </main>
@@ -818,6 +839,12 @@ mark.red { background: var(--leech); color: var(--bone); }
 <footer class="behind" id="behind" data-ch="5">
   <h2>ที่มาของข้อมูล</h2>
   <p class="src-lead">เรื่องนี้ใช้คำร้องใน Traffy Fondue ที่มีพิกัดในกรุงเทพฯ 94,587 เรื่อง ช่วง 1 ก.ย.–27 ต.ค. 2569 คัดเหลือคำร้องที่พูดถึงสัตว์อันตรายจริง 738 เรื่อง และตัดบ้านเลขที่กับชื่อหมู่บ้านออกเพื่อความเป็นส่วนตัว</p>
+  <ol class="sieve">
+    <li><b>94,587</b><span>คำร้องทั้งหมดในกรุงเทพฯ</span></li>
+    <li><b>14,105</b><span>มีคำที่ดูเหมือนชื่อสัตว์</span></li>
+    <li><b>4,996</b><span>พูดถึงสัตว์จริง หลังตัดคำแบบ “สัญจรเข้า-ออก” (จรเข้) “หนูเป็นนักเรียน” และ “หมาเห่า” (เห่า)</span></li>
+    <li class="hl"><b>738</b><span>พูดถึงสัตว์ที่อันตรายต่อคน: งู ปลิง ตะขาบ แมงป่อง หนู/ฉี่หนู รวมคำร้องที่เขียนกว้างๆ ว่าสัตว์มีพิษหรือสัตว์เลื้อยคลาน</span></li>
+  </ol>
   <div class="cols">
     <div><b>ข้อควรรู้</b><ul><li>ตัวเลขคือจำนวนคำร้องที่พูดถึงสัตว์ ไม่ใช่จำนวนสัตว์จริง</li><li>เขตที่คนใช้ Traffy Fondue มาก จะมีคำร้องมากตามไปด้วย</li><li>สถานะ “เสร็จสิ้น” คือปิดเรื่องในระบบ ไม่ได้แปลว่าแก้ปัญหาได้เสมอ</li></ul></div>
     <div><b>แหล่งอ้างอิง</b><ul>
@@ -837,7 +864,7 @@ mark.red { background: var(--leech); color: var(--bone); }
 /* ภาพวาดทั้งหมดของเว็บ วาดเองด้วย SVG (ไม่ใช้รูปจากที่อื่น)
    วิธีใช้ในหน้าเว็บ: <svg viewBox="0 0 120 80"><use href="#snake"/></svg>
    ขนาด viewBox ของแต่ละภาพ:
-     สัตว์ 120×80 : snake งู · rat หนู · centipede ตะขาบ · leech ปลิง
+     สัตว์ 120×80 : snake งู · rat หนู · centipede ตะขาบ · leech ปลิง · scorpion แมงป่อง · lizard ตะกวด
      จระเข้ 140×80 : croc (มีชีวิต) · croc-x (ตายแล้ว)
      ฉาก 480×320  : scene-night บ้านกลางน้ำตอนกลางคืน
      ฉาก 160×110  : scene-climb สัตว์หนีน้ำขึ้นบ้าน · scene-stagnant น้ำขัง · scene-germ เชื้อฉี่หนู
@@ -904,6 +931,31 @@ mark.red { background: var(--leech); color: var(--bone); }
   <circle cx="101" cy="45" r="7" fill="#8A3520"/>
   <path d="M105 41Q111 33 118 32M105 49Q112 55 118 56" fill="none" stroke="#E8893B" stroke-width="1.6" stroke-linecap="round"/>
   <circle cx="103" cy="42.5" r="1.4" fill="#F2C46B"/><circle cx="103" cy="47.5" r="1.4" fill="#F2C46B"/>
+</symbol>
+
+<symbol id="scorpion" viewBox="0 0 120 80">
+  <ellipse cx="56" cy="72" rx="40" ry="3.5" fill="#000" opacity=".2"/>
+  <path d="M48 57l-9 11M54 59l-4 11M61 59l3 11M67 57l9 10" stroke="#4A2F1C" stroke-width="2.6" stroke-linecap="round" fill="none"/>
+  <path d="M42 50Q30 44 25 36M43 55Q31 60 23 60" stroke="#6B4528" stroke-width="4.5" stroke-linecap="round" fill="none"/>
+  <path d="M26 37C20 36 15 32 14 26C19 27 22 29 24 32C23 27 25 23 29 22C30 28 30 33 26 37Z" fill="#7B5030"/>
+  <path d="M23 60C17 62 13 67 13 72C18 70 21 68 23 65C24 70 27 73 31 73C31 67 28 62 23 60Z" fill="#7B5030"/>
+  <ellipse cx="56" cy="52" rx="17" ry="9.5" fill="#7B5030"/>
+  <path d="M47 45v14M53 43v18M59 43v18M65 45v14" stroke="#4A2F1C" stroke-width="1.5" opacity=".6"/>
+  <path d="M71 50C83 49 92 41 92 29C92 19 86 14 79 16" stroke="#7B5030" stroke-width="7.5" stroke-linecap="round" fill="none"/>
+  <path d="M84 46l3 3M89 38l4 1M91 28l4 -1M87 19l3 -3" stroke="#4A2F1C" stroke-width="1.6" stroke-linecap="round"/>
+  <path d="M79 16C74 14 70 17 70 22C73 20 76 20 79 22Z" fill="#D9534F"/>
+  <circle cx="42" cy="49.5" r="1.4" fill="#F2C46B"/><circle cx="42" cy="54.5" r="1.4" fill="#F2C46B"/>
+</symbol>
+
+<symbol id="lizard" viewBox="0 0 120 80">
+  <ellipse cx="62" cy="70" rx="52" ry="3.5" fill="#000" opacity=".2"/>
+  <path d="M42 51C30 55 18 58 3 61C17 63 30 61 44 58Z" fill="#56634A"/>
+  <path d="M55 56l-6 10l-7 1M51 47l-8 -8l-6 0M82 54l5 10l7 1M86 45l7 -7l6 0" stroke="#46523C" stroke-width="3.6" stroke-linecap="round" stroke-linejoin="round" fill="none"/>
+  <path d="M38 54C46 44 66 41 84 44C92 45 98 43 104 40C110 38 117 40 117 44C117 48 111 50 104 49C96 48 92 52 84 54C68 58 50 60 38 54Z" fill="#66744F"/>
+  <circle cx="54" cy="50" r="1.8" fill="#D9C36B"/><circle cx="62" cy="48" r="1.8" fill="#D9C36B"/><circle cx="70" cy="49.5" r="1.8" fill="#D9C36B"/>
+  <circle cx="66" cy="53.5" r="1.6" fill="#D9C36B"/><circle cx="78" cy="50.5" r="1.8" fill="#D9C36B"/><circle cx="58" cy="54" r="1.5" fill="#D9C36B"/>
+  <circle cx="109" cy="42" r="1.5" fill="#E9E3D3"/>
+  <path d="M117 45l4 -2M117 45l4 2" stroke="#D9534F" stroke-width="1.3" stroke-linecap="round"/>
 </symbol>
 
 <symbol id="leech" viewBox="0 0 120 80">
@@ -1311,6 +1363,13 @@ window.STORY = {
   /* หน้า "คืนที่น้ำมา": คำร้องเรื่องน้ำท่วมรายวัน 18 ก.ย.–14 ต.ค. */
   floodDaily: [57,62,90,61,90,108,84,1883,5089,3167,2784,1522,1337,1210,1080,857,631,593,737,552,349,282,190,239,370,433,855],
 
+  /* หน้า "น้ำมา สัตว์ก็มา": คำร้องทุกประเภท [16 วันก่อนน้ำท่วม, 16 วันช่วงน้ำท่วม]
+     และคำร้องที่พูดถึงสัตว์แต่ละชนิด [ชื่อ, ก่อน, ช่วงน้ำท่วม, 1 = สัตว์อันตรายที่เรื่องนี้ติดตาม] */
+  near: {
+    all: [19488, 40737],
+    rows: [["ปลิง", 3, 75, 1], ["ตะขาบ", 6, 24, 1], ["ตะกวด", 11, 39, 0], ["ยุง", 56, 192, 0], ["หนู / ฉี่หนู", 29, 67, 1], ["งู", 57, 96, 1], ["แมว", 180, 282, 0], ["แมลงสาบ", 11, 18, 0], ["หมา", 900, 1140, 0]]
+  },
+
   /* หน้า "น้ำที่ไม่ยอมไป": คำร้องสัตว์อันตราย และคำร้องเรื่องปลิง รายวัน 18 ก.ย.–14 ต.ค. */
   lag: {
     danger: [6,11,11,11,13,15,10,15,25,23,29,31,29,34,22,17,24,12,19,8,15,14,15,9,14,10,7],
@@ -1443,6 +1502,7 @@ window.STORY = {
 document.documentElement.classList.add('js');
 const S = window.STORY;
 const $ = id => document.getElementById(id);
+const $$ = q => [...document.querySelectorAll(q)];
 const NS = 'http://www.w3.org/2000/svg';
 const el = (tag, attrs = {}, parent) => { const n = document.createElementNS(NS, tag); for (const k in attrs) n.setAttribute(k, attrs[k]); if (parent) parent.appendChild(n); return n; };
 const txt = (s, attrs, parent) => { const t = el('text', attrs, parent); t.textContent = s; return t; };
@@ -1504,31 +1564,6 @@ document.querySelectorAll('.wanted .poster, #cal span').forEach(c => c.style.set
 (() => {
   const b = document.querySelector('.bubble');
   reg(b, () => { b.classList.remove('go'); b.classList.add('armed'); }, () => { b.classList.remove('armed'); void b.offsetWidth; b.classList.add('go'); });
-})();
-
-/* ===== จระเข้: พิมพ์คำค้น แล้วตัวเลขวิ่งจาก 0 จนหยุดที่ 566 (แตะตัวเลขเพื่อดูอีกครั้ง) ===== */
-(() => {
-  const box = $('p-croc'), q = $('q'), n = $('n566'), st = $('qStatus'), bar = box.querySelector('.search');
-  const word = q.textContent, parts = 'Segmenter' in Intl ? [...new Intl.Segmenter('th', { granularity: 'grapheme' }).segment(word)].map(s => s.segment) : [...word];
-  const arm = () => { q.textContent = ''; n.textContent = '0'; st.textContent = ' '; bar.classList.remove('searching'); n.classList.remove('landed', 'ticking'); };
-  const run = job => {
-    arm(); n.classList.add('ticking'); bar.classList.add('searching');
-    let i = 0;
-    const type = () => {
-      if (!job.on) return;
-      if (i < parts.length) { q.textContent += parts[i++]; setTimeout(type, 110); return; }
-      st.textContent = 'กำลังค้นหา…';
-      setTimeout(() => {
-        if (!job.on) return;
-        bar.classList.remove('searching');
-        tween(3000, t => { const v = Math.round(566 * t); n.textContent = v; st.textContent = `พบ ${v} คำร้อง`; }, 0, t => 1 - Math.pow(1 - t, 4), job)
-          .then(() => { n.textContent = '566'; st.textContent = 'พบ 566 คำร้อง'; n.classList.remove('ticking'); n.classList.add('landed'); });
-      }, 500);
-    };
-    type();
-  };
-  reg(box, arm, run);
-  n.title = 'แตะเพื่อดูอีกครั้ง'; n.addEventListener('click', () => replay(box));
 })();
 
 /* ===== คำร้องน้ำท่วมรายวัน: แท่งค่อยๆ พุ่งขึ้น แตะแท่งเพื่อดูตัวเลข ===== */
@@ -1621,110 +1656,6 @@ document.querySelectorAll('.wanted .poster, #cal span').forEach(c => c.style.set
   $('barReplay').addEventListener('click', () => replay(box));
 })();
 
-/* ===== จับผิดคำร้อง (รีเซ็ตทุกครั้งที่เลื่อนผ่าน) ===== */
-(() => {
-  const wrap = $('fakes'), cards = [...wrap.querySelectorAll('.fake')], score = $('fakeScore');
-  let done = 0, right = 0;
-  const base = cards.map(f => f.querySelector('.fake-why').textContent);
-  cards.forEach((f, k) => {
-    const why = f.querySelector('.fake-why');
-    f.querySelectorAll('button').forEach(b => b.addEventListener('click', () => {
-      if (f.classList.contains('done')) return;
-      const ok = b.dataset.a === f.dataset.real;
-      f.classList.add('done', ok ? 'right' : 'wrong'); b.classList.add('picked');
-      f.querySelectorAll('button').forEach(x => x.setAttribute('aria-disabled', 'true'));
-      why.innerHTML = `<b>${ok ? 'ถูกต้อง' : 'ไม่ใช่นะ'}</b> · ${esc(base[k])}`;
-      done++; if (ok) right++;
-      if (done === cards.length) score.textContent = `จับผิดถูก ${right} จาก ${cards.length} ข้อ · ` + (right === cards.length ? 'เก่งกว่าคอมพิวเตอร์แล้ว' : 'ไม่เป็นไร คอมพิวเตอร์ก็พลาดแบบนี้เหมือนกัน');
-    }));
-  });
-  reg(wrap, () => {
-    done = 0; right = 0; score.textContent = '';
-    cards.forEach((f, k) => {
-      f.classList.remove('done', 'right', 'wrong');
-      f.querySelectorAll('button').forEach(x => { x.classList.remove('picked'); x.removeAttribute('aria-disabled'); });
-      f.querySelector('.fake-why').textContent = base[k];
-    });
-  }, () => {});
-})();
-
-/* ===== ทายสิ (รีเซ็ตทุกครั้งที่เลื่อนผ่าน) ===== */
-(() => {
-  const q = $('quiz'), msg = $('quizMsg'), hint = msg.textContent;
-  q.querySelectorAll('button').forEach(b => b.addEventListener('click', () => {
-    q.classList.add('done'); q.querySelector('.ans').classList.add('win');
-    msg.innerHTML = b.classList.contains('ans')
-      ? '<b class="t-leech">ถูกต้อง!</b> ปลิงเพิ่มขึ้น 25 เท่า มากกว่างูเกือบ 15 เท่า'
-      : `คำตอบคือ <b class="t-leech">ปลิง</b> เพิ่มขึ้น 25 เท่า ส่วน${esc(b.dataset.name)}เพิ่ม ${esc(b.dataset.x)} เท่า`;
-  }));
-  reg($('p-quiz'), () => { q.classList.remove('done'); q.querySelector('.ans').classList.remove('win'); msg.textContent = hint; }, () => {});
-})();
-
-/* ===== รายเขต: ค้นหาเขตของคุณ (เขตที่เลือกไว้ไม่รีเซ็ต) ===== */
-const showDistrict = (() => {
-  const D = S.districts, sel = $('dSel'), card = $('dCard');
-  const max = Math.max(...D.map(r => Math.max(r[1], r[2])));
-  [...D].sort((a, b) => a[0].localeCompare(b[0], 'th')).forEach(r => { const o = document.createElement('option'); o.value = r[0]; o.textContent = 'เขต' + r[0]; sel.appendChild(o); });
-  const animals = [['leech', 'ปลิง', 3], ['snake', 'งู', 4], ['centipede', 'ตะขาบ', 5], ['rat', 'หนู/ฉี่หนู', 6]];
-  const render = name => {
-    const r = D.find(x => x[0] === name); if (!r) return;
-    const [n, b, f, , , , , st] = r;
-    const rank = 1 + D.filter(x => x[2] > f).length, srank = 1 + D.filter(x => x[7] > st).length;
-    let chip;
-    if (f > b) chip = b ? `<span class="chip up">เพิ่มขึ้น ${f / b >= 1.95 ? 'ราว ' + Math.round(f / b) : (f / b).toFixed(1)} เท่า</span>` : `<span class="chip up">จาก 0 เป็น ${f} เรื่อง</span>`;
-    else chip = f === b ? '<span class="chip flat">เท่าเดิม</span>' : '<span class="chip down">ลดลง</span>';
-    const an = animals.filter(a => r[a[2]] > 0);
-    card.innerHTML = `
-      <div class="fc-head"><h3>เขต${esc(n)}</h3>${chip}</div>
-      <div class="fc-bars">
-        <div class="fc-row"><span>ก่อนน้ำท่วม</span><div class="fc-track"><i style="background:var(--silt)" data-w="${b / max * 100}"></i></div><b>${b}</b></div>
-        <div class="fc-row"><span>ช่วงน้ำท่วม</span><div class="fc-track"><i style="background:var(--leech)" data-w="${f / max * 100}"></i></div><b>${f}</b></div>
-      </div>
-      <p class="muted">คำร้องสัตว์อันตราย นับ 16 วันเท่ากัน · ช่วงน้ำท่วมมากเป็นอันดับ ${rank} จาก 50 เขต</p>
-      ${an.length ? `<div class="fc-animals">${an.map(a => `<span><svg viewBox="0 0 120 80" aria-hidden="true"><use href="#${a[0]}"/></svg>${a[1]} <b>${r[a[2]]}</b></span>`).join('')}</div>` : '<p class="muted">ช่วงน้ำท่วมไม่มีคำร้องที่ระบุว่าเป็นงู ปลิง ตะขาบ หรือหนู</p>'}
-      <p class="fc-stand">${st > 0 ? `มีคำร้องที่บอกว่า<b>น้ำขัง 3 วันขึ้นไป ${nf(st)} เรื่อง</b> มากเป็นอันดับ ${srank} จาก 50 เขต` : 'ไม่มีคำร้องที่บอกว่าน้ำขัง 3 วันขึ้นไป'}</p>`;
-    requestAnimationFrame(() => requestAnimationFrame(() => card.querySelectorAll('.fc-track i').forEach(i => i.style.width = i.dataset.w + '%')));
-  };
-  let mark = () => {};
-  sel.addEventListener('change', () => { render(sel.value); mark(sel.value); });
-  const show = name => { sel.value = name; render(name); mark(name); };
-  show('หนองจอก');
-  return { show, onMark: fn => { mark = fn; fn(sel.value); } };
-})();
-
-/* ===== dumbbell 14 เขต: จุดช่วงน้ำท่วมวิ่งออกจากจุดก่อนน้ำท่วม แตะแถวเพื่อดูเขตนั้น ===== */
-(() => {
-  const rows = [...S.districts].sort((a, b) => b[2] - a[2] || b[1] - a[1] || a[0].localeCompare(b[0], 'th')).slice(0, 14).map(r => [r[0], r[1], r[2], r[3]]);
-  const W = 900, rh = 32, T = 50, H = T + rows.length * rh + 30, x0 = 150, x1 = 760, vmax = 35, x = v => x0 + v / vmax * (x1 - x0);
-  const box = $('dumbbell'), s = el('svg', { viewBox: `0 0 ${W} ${H}` }, box);
-  const bone = css('--bone'), red = css('--leech'), heat = d => Math.min(1, Math.max(0, d) / 26);
-  el('circle', { cx: 160, cy: 18, r: 6, fill: css('--silt'), 'fill-opacity': 0.45 }, s); txt('ก่อนน้ำท่วม', { x: 172, y: 23 }, s);
-  el('circle', { cx: 280, cy: 18, r: 7, fill: bone }, s); txt('ช่วงน้ำท่วม', { x: 292, y: 23 }, s);
-  el('circle', { cx: 400, cy: 18, r: 7, fill: red }, s); txt('ยิ่งแดง ยิ่งเพิ่มมาก', { x: 412, y: 23 }, s);
-  txt('ปลิง', { x: 850, y: 23, 'text-anchor': 'middle' }, s);
-  const parts = rows.map(([n, b, f, l], i) => {
-    const y = T + i * rh, c = mix(bone, red, heat(f - b));
-    const bg = el('rect', { x: 4, y: y - rh / 2, width: W - 8, height: rh, rx: 6, fill: css('--siren'), 'fill-opacity': 0 }, s);
-    el('line', { x1: x0, x2: x1, y1: y, y2: y, stroke: css('--line') }, s);
-    const name = txt(n, { x: x0 - 12, y: y + 5, 'text-anchor': 'end' }, s);
-    const seg = el('line', { x1: x(b), x2: x(f), y1: y, y2: y, 'stroke-width': 3, style: `stroke:${c};stroke-opacity:0.6` }, s);
-    el('circle', { cx: x(b), cy: y, r: 6, fill: css('--silt'), 'fill-opacity': 0.45 }, s);
-    const dot = el('circle', { cx: x(f), cy: y, r: 7, style: `fill:${c}` }, s);
-    const lab = txt(`${b} → ${f}`, { x: x(Math.max(b, f)) + 14, y: y + 5 }, s);
-    const lt = txt(String(l), { x: 850, y: y + 5, 'text-anchor': 'middle' }, s); if (l >= 8) lt.setAttribute('style', `fill:${red};font-weight:600`);
-    const hit = el('rect', { x: 0, y: y - rh / 2, width: W, height: rh, class: 'hit' }, s);
-    hit.addEventListener('click', () => { showDistrict.show(n); $('finder').scrollIntoView({ behavior: reduce ? 'auto' : 'smooth', block: 'nearest' }); });
-    return { n, b, f, seg, dot, lab, lt, bg, name };
-  });
-  showDistrict.onMark(sel => parts.forEach(p => { const on = p.n === sel; p.bg.setAttribute('fill-opacity', on ? 0.12 : 0); p.name.classList.toggle('hl', on); p.lab.classList.toggle('hl', on); }));
-  [0, 10, 20, 30].forEach(v => txt(String(v), { x: x(v), y: H - 6, 'text-anchor': 'middle' }, s));
-  reg(box, () => parts.forEach(p => { p.seg.setAttribute('x2', x(p.b)); p.dot.setAttribute('cx', x(p.b)); p.dot.style.fill = bone; p.seg.style.stroke = bone; p.lab.style.opacity = 0; p.lt.style.opacity = 0; }),
-    job => parts.forEach((p, i) => tween(1000, t => {
-      const xv = x(p.b) + (x(p.f) - x(p.b)) * t, c = mix(bone, red, heat(p.f - p.b) * t);
-      p.seg.setAttribute('x2', xv); p.dot.setAttribute('cx', xv); p.dot.style.fill = c; p.seg.style.stroke = c;
-    }, i * 110, easeOut, job).then(() => { p.lab.style.opacity = 1; p.lt.style.opacity = 1; })));
-})();
-
 /* ===== Aha: เส้นวาดตัวเอง จุดพีคเด้ง แตะหรือลากเพื่อดูตัวเลขแต่ละวัน ===== */
 (() => {
   const danger = S.lag.danger, leech = S.lag.leech;
@@ -1773,54 +1704,116 @@ const showDistrict = (() => {
   });
 })();
 
-/* ===== แผนที่รายเขต: สีค่อยๆ ขึ้นทีละวันเหมือน heat map แตะเขตเพื่อดูตัวเลข ===== */
+/* ===== น้ำมา สัตว์ก็มา: แท่งยาวตามจำนวนเท่าที่เพิ่ม (สเกล log เพราะปลิงเพิ่ม 25 เท่า) · ทำเป็น HTML จึงอ่านได้ทุกขนาดจอ ===== */
 (() => {
-  const M = S.map, box = $('map'), dayEl = $('mapDay'), inp = $('mapDayIn'), read = $('mapRead'), hint = read.textContent;
+  const rows = S.near.rows, ALL = S.near.all[1] / S.near.all[0], box = $('near');
+  const pos = v => Math.log(Math.max(1, v)) / Math.log(30) * 78;   /* เว้นที่ขวาไว้ให้ตัวเลข */
+  const fx = v => (v >= 10 ? Math.round(v) : (Math.round(v * 10) / 10).toString());
+  box.innerHTML = `<div class="nb-refw"><div class="nb-ref" style="left:${pos(ALL)}%"><span>คำร้องทุกประเภท ×${fx(ALL)}</span></div></div>` +
+    rows.map(([n, b, f, d]) => `<div class="nb-row${d ? ' d' : ''}"><span class="nb-n">${esc(n)}</span><span class="nb-t"><i style="--w:${pos(f / b).toFixed(1)}%"></i><b>×${fx(f / b)}</b><small>${nf(b)} → ${nf(f)} เรื่อง</small></span></div>`).join('') +
+    `<div class="nb-axis">${[1, 2, 5, 10, 25].map(t => `<span style="left:${pos(t)}%">×${t}</span>`).join('')}</div>`;
+  classAnim(box);
+})();
+
+/* ===== ผังจุดเสี่ยง: เขต × ชนิดสัตว์ (12 เขตที่มีคำร้องมากที่สุด + เขตที่เจอหนูหรืองูมากที่สุดถ้ายังไม่อยู่ในผัง) ===== */
+(() => {
+  const D = S.districts, box = $('hotgrid');
+  const COLS = [[3, 'ปลิง', 'leech'], [4, 'งู', 'snake'], [5, 'ตะขาบ', 'centipede'], [6, 'หนู / ฉี่หนู', 'rat']];
+  const rows = [...D].sort((a, b) => b[2] - a[2] || a[0].localeCompare(b[0], 'th')).slice(0, 12);
+  [3, 4, 6].forEach(k => { const best = [...D].sort((a, b) => b[k] - a[k])[0]; if (!rows.includes(best)) rows.push(best); });
+  const mx = k => Math.max(...D.map(r => r[k])), maxT = mx(2), maxS = mx(7), maxA = Math.max(...COLS.map(([k]) => mx(k)));  /* สัตว์ทุกชนิดใช้สเกลเดียวกัน */
+  box.innerHTML = `<div class="hg-row hg-head" role="row"><span role="columnheader">เขต</span><span role="columnheader">รวม</span>${COLS.map(([, n, a]) => `<span role="columnheader"><svg viewBox="0 0 120 80" aria-hidden="true"><use href="#${a}"/></svg>${n}</span>`).join('')}<span role="columnheader">น้ำขัง 3 วัน+</span></div>` +
+    rows.map(r => `<div class="hg-row" role="row"><span role="rowheader">${esc(r[0])}</span><span role="cell" class="hg-tot"><i style="width:${r[2] / maxT * 100}%"></i><b>${r[2]}</b></span>${COLS.map(([k]) => {
+      const v = r[k], best = v > 0 && v === mx(k) && k !== 5;
+      return `<span role="cell" class="hg-c${best ? ' best' : ''}${v ? '' : ' zero'}" style="--a:${(v / maxA).toFixed(2)}">${v || '·'}</span>`;
+    }).join('')}<span role="cell" class="hg-c st${r[7] ? '' : ' zero'}" style="--a:${(r[7] / maxS).toFixed(2)}">${r[7] ? nf(r[7]) : '·'}</span></div>`).join('');
+})();
+
+/* ===== แผนที่เฝ้าระวัง: เลือกสัตว์ (สีของเขต) หรือเลือกเขต (การ์ดบอกว่าต้องระวังอะไร ต้องแก้อะไร) ===== */
+(() => {
+  const M = S.map, D = S.districts, byName = Object.fromEntries(D.map(r => [r[0], r]));
+  const box = $('map'), key = $('mapKey'), note = $('layerNote'), sel = $('dSel'), card = $('dCard');
+  const COL = ['#1D2F34', '#3D3A2C', '#6E4F26', '#A86A2B', '#DB8A3A', '#F6C76E'];
+  const AB = [0, 1, 2, 4, 7, 11], AL = ['0', '1', '2–3', '4–6', '7–10', '11+'];
+  const LAY = {
+    all: { k: 2, n: 'คำร้องสัตว์อันตรายทั้งหมด', bins: [0, 1, 5, 10, 15, 20], lab: ['0', '1–4', '5–9', '10–14', '15–19', '20+'] },
+    leech: { k: 3, n: 'คำร้องเรื่องปลิง', bins: AB, lab: AL, extra: '67 จาก 75 เรื่องอยู่ในพื้นที่ที่น้ำขังเกิน 3 วัน' },
+    snake: { k: 4, n: 'คำร้องเรื่องงู', bins: AB, lab: AL },
+    centipede: { k: 5, n: 'คำร้องเรื่องตะขาบ', bins: AB, lab: AL, flat: true },
+    rat: { k: 6, n: 'คำร้องเรื่องหนูและฉี่หนู', bins: AB, lab: AL, extra: 'พบทั้งในเขตเมืองและชานเมือง' },
+    stand: { k: 7, n: 'คำร้องที่แจ้งว่าน้ำขัง 3 วันขึ้นไป', bins: [0, 1, 50, 100, 200, 350], lab: ['0', '1–49', '50–99', '100–199', '200–349', '350+'] },
+  };
+  const ANI = [['leech', 'ปลิง', 3], ['snake', 'งู', 4], ['centipede', 'ตะขาบ', 5], ['rat', 'หนู / ฉี่หนู', 6]];
+  const FIX = {
+    leech: ['i-salt', 'สูบหรือระบายน้ำที่ขังนาน แจกบูทและเกลือ และตั้งจุดปฐมพยาบาลห้ามเลือด'],
+    snake: ['i-trash', 'จัดทีมจับงูประจำพื้นที่ช่วงน้ำท่วม และเก็บกองขยะ กองไม้ วัชพืชที่งูใช้ซ่อน'],
+    centipede: ['i-firstaid', 'เตือนให้เคาะรองเท้าและเช็กที่นอนก่อนใช้ และแจกชุดปฐมพยาบาล'],
+    rat: ['i-thermo', 'เก็บขยะ แจกบูทและถุงมือ และเฝ้าระวังโรคฉี่หนูต่ออีก 2 สัปดาห์หลังน้ำลด'],
+    stand: ['i-clock', 'เริ่มนาฬิกา 72 ชั่วโมง ให้มีคนไปถึงทุกคำร้องสัตว์อันตรายในพื้นที่น้ำขัง'],
+    general: ['i-team', 'ส่งเจ้าหน้าที่ไปดูว่าเป็นสัตว์ชนิดใด เพราะคำร้องเขียนกว้างๆ ว่าสัตว์มีพิษหรือสัตว์เลื้อยคลาน'],
+  };
+  const rankOf = (k, v) => 1 + D.filter(r => r[k] > v).length;
+  const colOf = (L, v) => { let c = 0; L.bins.forEach((b, i) => { if (v >= b) c = i; }); return COL[c]; };
   const s = el('svg', { viewBox: `0 0 ${M.W} ${M.H}` }, box);
-  const BIN = [0, 1, 50, 100, 200, 350], COL = ['#1D2F34', '#3D3A2C', '#6E4F26', '#A86A2B', '#DB8A3A', '#F6C76E'];
-  const colOf = v => { let k = 0; BIN.forEach((b, i) => { if (v >= b) k = i; }); return COL[k]; };
-  const rad = n => n ? 4.5 + 3.2 * Math.sqrt(n) : 0;
-  const gF = el('g', {}, s), gE = el('g', {}, s), gL = el('g', {}, s), gB = el('g', {}, s), hl = el('path', { class: 'hl', style: 'display:none' }, s);
-  let day = 15, sel = -1;
-  const tell = i => { const o = D[i]; read.innerHTML = `<b>เขต${esc(o.name)}</b> · ถึง ${FLOOD[day]} · น้ำขัง 3 วันขึ้นไป <b>${nf(o.stand[day])}</b> คำร้อง · ปลิง <b>${o.leech[day]}</b> เรื่อง`; };
-  const pick = i => { sel = i; hl.setAttribute('d', D[i].d); hl.style.display = ''; tell(i); };
-  const D = M.d.map(([name, d, x, y, r, stand, leech], i) => {
+  const gF = el('g', {}, s), gE = el('g', {}, s), gL = el('g', {}, s), hl = el('path', { class: 'hl', style: 'display:none' }, s);
+  const P = M.d.map(([name, d, x, y, r]) => {
     const p = el('path', { d, class: 'dist' }, gF);
     el('path', { d, class: 'edge' }, gE);
-    const R = rad(leech[15]);
-    if (r >= 15) {
-      const big = r >= 24;
-      txt(name, { x, y: R ? y + R + (big ? 12 : 10) : y, class: 'lab', 'font-size': big ? 13.5 : 10.5, 'text-anchor': 'middle', 'dominant-baseline': 'middle' }, gL);
-    }
-    const g = el('g', { class: 'bub' }, gB);
-    const c = R ? el('circle', { cx: x, cy: y, r: R }, g) : null;
-    const t = R ? txt('', { x, y: y + 0.5, 'font-size': 11.5, 'text-anchor': 'middle', 'dominant-baseline': 'middle' }, g) : null;
-    p.addEventListener('pointerenter', () => pick(i));
-    p.addEventListener('click', () => pick(i));
-    return { name, d, stand, leech, p, c, t, R };
+    if (r >= 15) txt(name, { x, y, class: 'lab', 'font-size': r >= 24 ? 13.5 : 10.5, 'text-anchor': 'middle', 'dominant-baseline': 'middle' }, gL);
+    p.addEventListener('click', () => pick(name, true));
+    return { name, d, p };
   });
-  const show = k => {
-    day = k;
-    D.forEach(o => {
-      o.p.style.fill = colOf(o.stand[k]);
-      if (o.c) { const n = o.leech[k]; o.c.style.transform = `scale(${n ? rad(n) / o.R : 0})`; o.t.textContent = n >= 2 ? n : ''; }
-    });
-    dayEl.textContent = `วันที่ ${k + 1} · ${FLOOD[k]}`; inp.value = k + 1;
-    if (sel >= 0) tell(sel);
+  let layer = 'all';
+  const top = k => {
+    const sorted = [...D].filter(r => r[k] > 0).sort((a, b) => b[k] - a[k]);
+    if (!sorted.length) return [];
+    const cut = sorted[Math.min(2, sorted.length - 1)][k], list = sorted.filter(r => r[k] >= cut);
+    return list.length <= 5 ? list : sorted.slice(0, 3);
   };
-  /* มือถือ: แผนที่กว้างกว่าจอ ให้เปิดมาที่ฝั่งตะวันออกซึ่งเป็นจุดสำคัญของเรื่อง */
+  const paint = (anim, job) => {
+    const L = LAY[layer];
+    P.forEach((o, i) => {
+      const c = colOf(L, byName[o.name][L.k]);
+      if (anim) { o.p.style.fill = COL[0]; setTimeout(() => { if (!job || job.on) o.p.style.fill = c; }, 150 + rankOf(L.k, byName[o.name][L.k]) * 28); }
+      else o.p.style.fill = c;
+    });
+    key.innerHTML = `<span class="hk-t">สีของเขต = ${L.n} ช่วงน้ำท่วม</span><span class="hk-row">${COL.map(c => `<i style="background:${c}"></i>`).join('')}</span><span class="hk-lab">${L.lab.map(t => `<span>${t}</span>`).join('')}</span>`;
+    const tot = D.reduce((a, r) => a + r[L.k], 0), nd = D.filter(r => r[L.k] > 0).length, t3 = top(L.k);
+    note.innerHTML = `<b>${L.n} ${nf(tot)} เรื่อง</b> พบใน ${nd} เขต · ` + (L.flat
+      ? `มีเขตละไม่เกิน ${Math.max(...D.map(r => r[L.k]))} เรื่อง จึงไม่ควรจัดอันดับรายเขต`
+      : `มากที่สุดที่ ${t3.map(r => `${esc(r[0])} ${nf(r[L.k])}`).join(' · ')}`) + (L.extra ? ` · ${L.extra}` : '');
+    $$('#layers button').forEach(b => b.setAttribute('aria-pressed', String(b.dataset.l === layer)));
+  };
+  [...D].sort((a, b) => a[0].localeCompare(b[0], 'th')).forEach(r => { const o = document.createElement('option'); o.value = r[0]; o.textContent = 'เขต' + r[0]; sel.appendChild(o); });
+  const render = name => {
+    const r = byName[name]; if (!r) return;
+    const [n, b, f, , , , , st] = r;
+    const an = ANI.filter(a => r[a[2]] > 0).sort((p, q) => r[q[2]] - r[p[2]]);
+    const fixes = an.filter(a => r[a[2]] >= 2).map(a => FIX[a[0]]);
+    if (st >= 50) fixes.push(FIX.stand);
+    if (f > 0 && !an.length) fixes.push(FIX.general);
+    card.innerHTML = `
+      <div class="fc-head"><h3>เขต${esc(n)}</h3><span class="chip ${f ? 'up' : 'flat'}">${f ? `อันดับ ${rankOf(2, f)} จาก 50 เขต` : 'ไม่มีคำร้อง'}</span></div>
+      <p class="muted">คำร้องสัตว์อันตรายช่วงน้ำท่วม <b>${f}</b> เรื่อง · 16 วันก่อนหน้า ${b} เรื่อง</p>
+      <div class="fc-sec"><h4>ต้องระวัง</h4>${an.length ? `<ul class="watch">${an.map(([a, nm, k]) => {
+        const rk = rankOf(k, r[k]);
+        return `<li><svg viewBox="0 0 120 80" aria-hidden="true"><use href="#${a}"/></svg><span>${nm} <b>${r[k]}</b> เรื่อง</span>${a !== 'centipede' && rk <= 3 ? `<em>จุดเสี่ยงอันดับ ${rk}</em>` : ''}</li>`;
+      }).join('')}</ul>` : `<p class="muted">${f ? 'คำร้องเขียนกว้างๆ ว่าสัตว์มีพิษหรือสัตว์เลื้อยคลาน ไม่ได้ระบุชนิด' : 'ช่วงน้ำท่วมไม่มีคำร้องสัตว์อันตรายในเขตนี้ แต่คำร้องน้อยไม่ได้แปลว่าไม่มีอันตราย'}</p>`}
+      <p class="fc-stand">${st > 0 ? `มีคำร้องที่แจ้งว่า<b>น้ำขัง 3 วันขึ้นไป ${nf(st)} เรื่อง</b> อันดับ ${rankOf(7, st)} จาก 50 เขต` : 'ไม่มีคำร้องที่แจ้งว่าน้ำขัง 3 วันขึ้นไป'}</p></div>
+      ${fixes.length ? `<div class="fc-sec"><h4>ต้องแก้ไข</h4><ul class="fix">${fixes.map(([ic, t]) => `<li><svg viewBox="0 0 64 64" aria-hidden="true"><use href="#${ic}"/></svg><span>${t}</span></li>`).join('')}</ul></div>` : ''}`;
+  };
+  const pick = (name, fromMap) => {
+    sel.value = name; render(name);
+    const o = P.find(x => x.name === name); if (o) { hl.setAttribute('d', o.d); hl.style.display = ''; }
+    if (fromMap && innerWidth < 900) card.scrollIntoView({ behavior: reduce ? 'auto' : 'smooth', block: 'nearest' });
+  };
+  sel.addEventListener('change', () => pick(sel.value));
+  $$('#layers button').forEach(b => b.addEventListener('click', () => { layer = b.dataset.l; stop(box); paint(false); }));
+  /* มือถือ: แผนที่กว้างกว่าจอ ให้เปิดมาที่ฝั่งตะวันออกซึ่งมีจุดเสี่ยงมากที่สุด */
   const east = () => { if (box.scrollWidth > box.clientWidth) box.scrollLeft = box.scrollWidth - box.clientWidth; };
   requestAnimationFrame(east);
-  const arm = () => {
-    east();
-    D.forEach(o => { o.p.style.fill = COL[0]; if (o.c) { o.c.style.transform = 'scale(0)'; o.t.textContent = ''; } });
-    dayEl.textContent = 'ก่อนน้ำท่วม'; inp.value = 1; sel = -1; hl.style.display = 'none'; read.textContent = hint;
-  };
-  const play = async job => { for (let k = 0; k < 16; k++) { show(k); await wait(k === 15 ? 0 : 380, job); } };
-  reg(box, arm, play);
-  show(15);
-  inp.addEventListener('input', () => { stop(box); show(+inp.value - 1); });
-  $('mapPlay').addEventListener('click', () => replay(box));
+  paint(false); pick('หนองจอก');
+  reg(box, () => { east(); P.forEach(o => { o.p.style.fill = COL[0]; }); }, job => paint(true, job));
 })();
 
 /* ===== ช่องว่าง: นาฬิกา 30 วัน ช่องค่อยๆ ติดเมื่อคำร้องถูกปิด ที่เหลือกะพริบแดง ===== */
@@ -1879,25 +1872,6 @@ const unlockGap = (() => {
   return fn => { open = fn; };
 })();
 
-/* ===== เช็กความพร้อม (จำไว้ในเครื่องของผู้อ่าน ไม่รีเซ็ต) ===== */
-(() => {
-  const btns = [...document.querySelectorAll('#ready button')], KEY = 'whoswims-ready';
-  const score = $('rScore'), bar = $('rBar'), msg = $('rMsg');
-  let saved = [];
-  try { saved = JSON.parse(localStorage.getItem(KEY) || '[]'); } catch (e) { saved = []; }
-  const upd = () => {
-    const on = btns.map((b, i) => b.getAttribute('aria-pressed') === 'true' ? i : -1).filter(i => i >= 0), n = on.length;
-    score.textContent = `${n} / ${btns.length}`; bar.style.width = n / btns.length * 100 + '%';
-    msg.textContent = n === 0 ? 'เริ่มแตะข้อแรกได้เลย' : n <= 4 ? 'เริ่มต้นดีแล้ว ยังเหลืออีกหลายข้อ' : n <= 8 ? 'มาได้ครึ่งทางแล้ว' : n < btns.length ? 'อีกนิดเดียวจะพร้อมเต็มที่' : 'พร้อมรับน้ำเต็มที่ ชวนเพื่อนบ้านทำด้วยกัน';
-    try { localStorage.setItem(KEY, JSON.stringify(on)); } catch (e) { /* ไม่มีที่เก็บก็ใช้ได้ */ }
-  };
-  btns.forEach((b, i) => {
-    if (Array.isArray(saved) && saved.includes(i)) b.setAttribute('aria-pressed', 'true');
-    b.addEventListener('click', () => { b.setAttribute('aria-pressed', b.getAttribute('aria-pressed') === 'true' ? 'false' : 'true'); upd(); });
-  });
-  upd();
-})();
-
 /* ===== คำศัพท์: แตะคำที่ขีดเส้นประเพื่อดูความหมาย ===== */
 (() => {
   const sheet = $('sheet'), t = $('sheetT'), p = $('sheetP'), x = $('sheetX');
@@ -1915,11 +1889,11 @@ const unlockGap = (() => {
 (() => {
   const flood = $('flood'), rust = $('rust'), heatEl = $('heat'), fill = $('gaugeFill'), day = $('gaugeDay'), root = document.documentElement, pf = document.querySelector('#prog .fill');
   /* [id, ระดับน้ำ 0–1, วันที่ของน้ำท่วม, ความแดง 0–1] */
-  const marks = [['p-open',0,0,0],['p-surge',0.5,1,0.1],['p-croc',0.5,1,0.12],['p-fake',0.55,2,0.18],['ch2',0.6,2,0.25],['p-quiz',0.62,3,0.3],['p-wanted',0.68,4,0.45],['p-voices',0.75,5,0.6],['p-home',0.85,7,0.72],['ch3',0.9,8,0.8],['p-lag',1,9,1],['p-map',0.9,10,0.9],['p-district',0.75,12,0.8],['ch4',0.6,13,0.7],['p-gap',0.5,14,0.65],['p-asks',0.3,16,0.5],['p-ready',0.15,20,0.25],['p-end',0.06,30,0.05],['behind',0.06,30,0]]
+  const marks = [['p-open',0,0,0],['p-surge',0.5,1,0.1],['p-near',0.55,2,0.2],['ch2',0.6,3,0.3],['p-wanted',0.7,4,0.5],['p-lag',1,9,1],['ch3',0.9,9,0.85],['p-hot',0.85,10,0.8],['p-map',0.8,12,0.75],['ch4',0.6,13,0.7],['p-gap',0.5,14,0.65],['p-asks',0.3,16,0.4],['p-end',0.06,30,0.05],['behind',0.06,30,0]]
     .filter(m => $(m[0]));
   const nodes = marks.map(m => $(m[0]));
   const nav = $('chap'), now = $('chapNow'), list = $('chapList'), num = $('chapNum'), name = $('chapName');
-  const NAMES = { 1: 'คืนที่น้ำมา', 2: 'ผู้ต้องสงสัยตัวจริง', 3: 'น้ำที่ไม่ยอมไป', 4: 'ใครจะไปถึงก่อน', 5: 'ที่มาของข้อมูล' };
+  const NAMES = { 1: 'น้ำมา สัตว์ก็มา', 2: 'สัตว์อันตราย มาเมื่อไหร่', 3: 'พื้นที่ไหน ต้องระวังอะไร', 4: 'ต้องแก้อะไรก่อน', 5: 'ที่มาของข้อมูล' };
   const chs = [...document.querySelectorAll('[data-ch]')], links = [...list.querySelectorAll('a')];
   const topOf = n => n.getBoundingClientRect().top + scrollY;
   let cur = 0, ticking = false;
